@@ -1,0 +1,1001 @@
+fecha,tienda,municipio,cliente_id,producto,categoria,cantidad,precio_unitario,total,metodo_pago
+2026-01-01,D1 El Bagre,El Bagre,CLI0003,Jabón Rey 300g,Aseo,2,3137,6274,Nequi
+2026-01-01,D1 El Bagre,El Bagre,CLI0094,Pasta Doria 500g,Granos,3,3987,11961,Nequi
+2026-01-01,D1 Acacías,Acacías,CLI0015,Café Sello Rojo 250g,Bebidas,3,11466,34398,Nequi
+2026-01-01,D1 Acacías,Acacías,CLI0195,Crema dental Colgate,Aseo,3,6520,19560,Efectivo
+2026-01-01,Ara San Gil,San Gil,CLI0244,Panela Cuadrada 500g,Endulzantes,2,4162,8324,Efectivo
+2026-01-02,D1 El Bagre,El Bagre,CLI0076,Sardinas Van Camps,Enlatados,1,5131,5131,Efectivo
+2026-01-02,D1 Acacías,Acacías,CLI0044,Papel higiénico Familia x4,Aseo,4,9668,38672,Efectivo
+2026-01-02,D1 Moniquirá,Moniquirá,CLI0176,Papel higiénico Familia x4,Aseo,1,9744,9744,Daviplata
+2026-01-02,D1 Moniquirá,Moniquirá,CLI0045,Azúcar Manuelita 1kg,Endulzantes,6,4588,27528,Tarjeta débito
+2026-01-02,D1 El Bagre,El Bagre,CLI0065,Huevos AA x12,Proteínas,6,12421,74526,Nequi
+2026-01-02,D1 El Bagre,El Bagre,CLI0202,Yogurt Alpina 1L,Lácteos,1,7106,7106,Nequi
+2026-01-02,D1 Acacías,Acacías,CLI0018,Papel higiénico Familia x4,Aseo,6,9792,58752,Efectivo
+2026-01-02,D1 Acacías,Acacías,CLI0151,Yogurt Alpina 1L,Lácteos,3,7326,21978,Efectivo
+2026-01-02,D1 Moniquirá,Moniquirá,CLI0105,Frijol Rojo 500g,Granos,2,7730,15460,Efectivo
+2026-01-02,D1 El Bagre,El Bagre,CLI0136,Crema dental Colgate,Aseo,1,6672,6672,Tarjeta débito
+2026-01-02,D1 El Bagre,El Bagre,CLI0174,Sardinas Van Camps,Enlatados,1,5182,5182,Bancolombia QR
+2026-01-02,D1 Moniquirá,Moniquirá,CLI0276,Leche Alquería 1L,Lácteos,2,3781,7562,Efectivo
+2026-01-02,Ara San Gil,San Gil,CLI0039,Pan tajado Bimbo,Panadería,4,7054,28216,Tarjeta débito
+2026-01-02,Ara San Gil,San Gil,CLI0133,Arroz Diana 1kg,Granos,5,4446,22230,Nequi
+2026-01-02,D1 Moniquirá,Moniquirá,CLI0208,Crema dental Colgate,Aseo,3,6554,19662,Efectivo
+2026-01-03,Ara Tumaco,Tumaco,CLI0026,Jabón Rey 300g,Aseo,4,3137,12548,Daviplata
+2026-01-03,Ara Tumaco,Tumaco,CLI0290,Azúcar Manuelita 1kg,Endulzantes,3,4618,13854,Efectivo
+2026-01-03,Ara San Gil,San Gil,CLI0259,Papel higiénico Familia x4,Aseo,1,9960,9960,Daviplata
+2026-01-03,D1 El Bagre,El Bagre,CLI0067,Gaseosa Postobón 1.5L,Bebidas,5,5292,26460,Efectivo
+2026-01-03,D1 El Bagre,El Bagre,CLI0276,Azúcar Manuelita 1kg,Endulzantes,1,4686,4686,Daviplata
+2026-01-03,D1 El Bagre,El Bagre,CLI0050,Frijol Rojo 500g,Granos,5,7958,39790,Efectivo
+2026-01-03,Ara San Gil,San Gil,CLI0263,Aceite Girasol 1L,Aceites,2,8384,16768,Efectivo
+2026-01-03,Ara Tumaco,Tumaco,CLI0200,Huevos AA x12,Proteínas,1,12658,12658,Efectivo
+2026-01-03,D1 Moniquirá,Moniquirá,CLI0079,Yogurt Alpina 1L,Lácteos,2,7392,14784,Efectivo
+2026-01-03,D1 Moniquirá,Moniquirá,CLI0186,Harina PAN 1kg,Granos,2,5304,10608,Tarjeta débito
+2026-01-03,D1 El Bagre,El Bagre,CLI0204,Panela Cuadrada 500g,Endulzantes,1,4020,4020,Bancolombia QR
+2026-01-03,Ara Tumaco,Tumaco,CLI0024,Jabón Rey 300g,Aseo,3,3266,9798,Nequi
+2026-01-03,D1 Moniquirá,Moniquirá,CLI0051,Pasta Doria 500g,Granos,1,3867,3867,Bancolombia QR
+2026-01-03,Ara San Gil,San Gil,CLI0145,Aceite Girasol 1L,Aceites,1,8742,8742,Bancolombia QR
+2026-01-04,Ara Tumaco,Tumaco,CLI0240,Café Sello Rojo 250g,Bebidas,3,11654,34962,Daviplata
+2026-01-04,D1 El Bagre,El Bagre,CLI0174,Jabón Rey 300g,Aseo,1,3140,3140,Daviplata
+2026-01-04,D1 El Bagre,El Bagre,CLI0112,Panela Cuadrada 500g,Endulzantes,2,4029,8058,Tarjeta débito
+2026-01-04,Ara San Gil,San Gil,CLI0121,Detergente Fab 1kg,Aseo,1,11355,11355,Efectivo
+2026-01-04,D1 Moniquirá,Moniquirá,CLI0296,Frijol Rojo 500g,Granos,1,7750,7750,Daviplata
+2026-01-04,D1 Acacías,Acacías,CLI0179,Huevos AA x12,Proteínas,5,12778,63890,Bancolombia QR
+2026-01-04,Ara Tumaco,Tumaco,CLI0213,Leche Alquería 1L,Lácteos,1,3864,3864,Nequi
+2026-01-05,D1 Moniquirá,Moniquirá,CLI0216,Frijol Rojo 500g,Granos,1,7714,7714,Nequi
+2026-01-05,D1 Moniquirá,Moniquirá,CLI0159,Atún Van Camps,Enlatados,1,6678,6678,Efectivo
+2026-01-05,Ara San Gil,San Gil,CLI0033,Arroz Diana 1kg,Granos,2,4571,9142,Nequi
+2026-01-05,D1 Moniquirá,Moniquirá,CLI0109,Aceite Girasol 1L,Aceites,3,8473,25419,Efectivo
+2026-01-05,Ara San Gil,San Gil,CLI0172,Gaseosa Postobón 1.5L,Bebidas,2,5333,10666,Tarjeta débito
+2026-01-05,D1 Moniquirá,Moniquirá,CLI0140,Café Sello Rojo 250g,Bebidas,2,11766,23532,Tarjeta débito
+2026-01-05,D1 Moniquirá,Moniquirá,CLI0115,Lentejas 500g,Granos,4,6107,24428,Daviplata
+2026-01-05,D1 Acacías,Acacías,CLI0146,Crema dental Colgate,Aseo,1,6554,6554,Bancolombia QR
+2026-01-05,Ara Tumaco,Tumaco,CLI0138,Café Sello Rojo 250g,Bebidas,1,11667,11667,Nequi
+2026-01-05,Ara Tumaco,Tumaco,CLI0051,Pan tajado Bimbo,Panadería,3,6898,20694,Nequi
+2026-01-05,Ara Tumaco,Tumaco,CLI0106,Detergente Fab 1kg,Aseo,4,11404,45616,Efectivo
+2026-01-05,Ara Tumaco,Tumaco,CLI0207,Panela Cuadrada 500g,Endulzantes,1,4082,4082,Bancolombia QR
+2026-01-05,D1 Moniquirá,Moniquirá,CLI0128,Yogurt Alpina 1L,Lácteos,5,7269,36345,Efectivo
+2026-01-05,D1 Moniquirá,Moniquirá,CLI0085,Detergente Fab 1kg,Aseo,1,11049,11049,Efectivo
+2026-01-06,D1 Moniquirá,Moniquirá,CLI0079,Yogurt Alpina 1L,Lácteos,1,7259,7259,Nequi
+2026-01-06,D1 Moniquirá,Moniquirá,CLI0078,Gaseosa Postobón 1.5L,Bebidas,3,5482,16446,Efectivo
+2026-01-06,D1 El Bagre,El Bagre,CLI0208,Huevos AA x12,Proteínas,1,12284,12284,Efectivo
+2026-01-06,D1 Acacías,Acacías,CLI0276,Crema dental Colgate,Aseo,1,6693,6693,Efectivo
+2026-01-06,D1 Moniquirá,Moniquirá,CLI0277,Pasta Doria 500g,Granos,5,4000,20000,Efectivo
+2026-01-06,Ara Tumaco,Tumaco,CLI0203,Aceite Girasol 1L,Aceites,2,8401,16802,Tarjeta débito
+2026-01-06,Ara Tumaco,Tumaco,CLI0160,Panela Cuadrada 500g,Endulzantes,4,4197,16788,Daviplata
+2026-01-06,D1 Acacías,Acacías,CLI0085,Arroz Diana 1kg,Granos,2,4601,9202,Nequi
+2026-01-06,D1 El Bagre,El Bagre,CLI0213,Harina PAN 1kg,Granos,1,5183,5183,Efectivo
+2026-01-07,Ara San Gil,San Gil,CLI0133,Jabón Rey 300g,Aseo,2,3225,6450,Efectivo
+2026-01-07,D1 Moniquirá,Moniquirá,CLI0080,Detergente Fab 1kg,Aseo,1,11150,11150,Nequi
+2026-01-07,D1 El Bagre,El Bagre,CLI0091,Frijol Rojo 500g,Granos,2,7971,15942,Nequi
+2026-01-07,Ara San Gil,San Gil,CLI0227,Harina PAN 1kg,Granos,1,5292,5292,Efectivo
+2026-01-07,Ara San Gil,San Gil,CLI0256,Frijol Rojo 500g,Granos,2,7893,15786,Efectivo
+2026-01-07,D1 Moniquirá,Moniquirá,CLI0246,Arroz Diana 1kg,Granos,1,4506,4506,Nequi
+2026-01-07,Ara Tumaco,Tumaco,CLI0222,Lentejas 500g,Granos,2,6309,12618,Efectivo
+2026-01-07,D1 Moniquirá,Moniquirá,CLI0284,Papel higiénico Familia x4,Aseo,3,10088,30264,Efectivo
+2026-01-07,D1 Moniquirá,Moniquirá,CLI0232,Jabón Rey 300g,Aseo,1,3267,3267,Bancolombia QR
+2026-01-07,Ara San Gil,San Gil,CLI0028,Arroz Diana 1kg,Granos,2,4515,9030,Efectivo
+2026-01-07,D1 Moniquirá,Moniquirá,CLI0097,Pasta Doria 500g,Granos,2,3953,7906,Tarjeta débito
+2026-01-07,D1 Acacías,Acacías,CLI0079,Frijol Rojo 500g,Granos,1,7817,7817,Efectivo
+2026-01-07,D1 Moniquirá,Moniquirá,CLI0149,Azúcar Manuelita 1kg,Endulzantes,5,4604,23020,Efectivo
+2026-01-08,D1 El Bagre,El Bagre,CLI0040,Jabón Rey 300g,Aseo,3,3220,9660,Tarjeta débito
+2026-01-08,D1 El Bagre,El Bagre,CLI0273,Detergente Fab 1kg,Aseo,2,11487,22974,Efectivo
+2026-01-08,D1 El Bagre,El Bagre,CLI0245,Yogurt Alpina 1L,Lácteos,1,7077,7077,Efectivo
+2026-01-08,D1 Moniquirá,Moniquirá,CLI0005,Atún Van Camps,Enlatados,2,6932,13864,Efectivo
+2026-01-08,D1 Moniquirá,Moniquirá,CLI0120,Huevos AA x12,Proteínas,3,12688,38064,Efectivo
+2026-01-08,D1 Acacías,Acacías,CLI0160,Lentejas 500g,Granos,1,6171,6171,Nequi
+2026-01-08,Ara San Gil,San Gil,CLI0270,Pan tajado Bimbo,Panadería,1,6833,6833,Nequi
+2026-01-08,D1 El Bagre,El Bagre,CLI0217,Yogurt Alpina 1L,Lácteos,2,7258,14516,Efectivo
+2026-01-08,Ara Tumaco,Tumaco,CLI0275,Café Sello Rojo 250g,Bebidas,1,11730,11730,Efectivo
+2026-01-09,Ara San Gil,San Gil,CLI0203,Sardinas Van Camps,Enlatados,1,5221,5221,Nequi
+2026-01-09,D1 Acacías,Acacías,CLI0025,Detergente Fab 1kg,Aseo,2,10994,21988,Daviplata
+2026-01-09,D1 Moniquirá,Moniquirá,CLI0077,Leche Alquería 1L,Lácteos,1,3830,3830,Efectivo
+2026-01-09,D1 El Bagre,El Bagre,CLI0136,Huevos AA x12,Proteínas,2,12330,24660,Nequi
+2026-01-09,Ara San Gil,San Gil,CLI0274,Jabón Rey 300g,Aseo,1,3270,3270,Efectivo
+2026-01-09,D1 Moniquirá,Moniquirá,CLI0185,Azúcar Manuelita 1kg,Endulzantes,2,4561,9122,Nequi
+2026-01-09,D1 Moniquirá,Moniquirá,CLI0037,Arroz Diana 1kg,Granos,1,4542,4542,Efectivo
+2026-01-09,Ara Tumaco,Tumaco,CLI0054,Azúcar Manuelita 1kg,Endulzantes,6,4549,27294,Nequi
+2026-01-09,Ara San Gil,San Gil,CLI0235,Lentejas 500g,Granos,2,6344,12688,Efectivo
+2026-01-09,Ara Tumaco,Tumaco,CLI0056,Jabón Rey 300g,Aseo,5,3242,16210,Efectivo
+2026-01-10,Ara Tumaco,Tumaco,CLI0161,Aceite Girasol 1L,Aceites,2,8515,17030,Efectivo
+2026-01-10,D1 Moniquirá,Moniquirá,CLI0101,Jabón Rey 300g,Aseo,3,3287,9861,Nequi
+2026-01-10,Ara Tumaco,Tumaco,CLI0169,Jabón Rey 300g,Aseo,2,3190,6380,Nequi
+2026-01-10,D1 El Bagre,El Bagre,CLI0138,Harina PAN 1kg,Granos,1,5219,5219,Tarjeta débito
+2026-01-10,Ara San Gil,San Gil,CLI0176,Sardinas Van Camps,Enlatados,2,5055,10110,Efectivo
+2026-01-10,D1 Acacías,Acacías,CLI0148,Harina PAN 1kg,Granos,2,5302,10604,Tarjeta débito
+2026-01-10,D1 El Bagre,El Bagre,CLI0036,Atún Van Camps,Enlatados,1,6836,6836,Efectivo
+2026-01-10,Ara San Gil,San Gil,CLI0167,Lentejas 500g,Granos,1,6259,6259,Efectivo
+2026-01-10,D1 Acacías,Acacías,CLI0263,Gaseosa Postobón 1.5L,Bebidas,1,5496,5496,Efectivo
+2026-01-11,D1 Moniquirá,Moniquirá,CLI0032,Yogurt Alpina 1L,Lácteos,3,7205,21615,Efectivo
+2026-01-11,Ara Tumaco,Tumaco,CLI0003,Café Sello Rojo 250g,Bebidas,1,11632,11632,Nequi
+2026-01-11,Ara Tumaco,Tumaco,CLI0240,Sardinas Van Camps,Enlatados,3,5031,15093,Tarjeta débito
+2026-01-11,D1 Moniquirá,Moniquirá,CLI0172,Papel higiénico Familia x4,Aseo,5,9617,48085,Tarjeta débito
+2026-01-11,Ara Tumaco,Tumaco,CLI0192,Huevos AA x12,Proteínas,2,12563,25126,Daviplata
+2026-01-11,Ara San Gil,San Gil,CLI0137,Café Sello Rojo 250g,Bebidas,1,11401,11401,Efectivo
+2026-01-11,D1 El Bagre,El Bagre,CLI0286,Detergente Fab 1kg,Aseo,4,10979,43916,Efectivo
+2026-01-11,D1 Acacías,Acacías,CLI0285,Frijol Rojo 500g,Granos,3,7681,23043,Tarjeta débito
+2026-01-11,Ara Tumaco,Tumaco,CLI0168,Huevos AA x12,Proteínas,1,12791,12791,Efectivo
+2026-01-11,D1 Acacías,Acacías,CLI0016,Sardinas Van Camps,Enlatados,1,5065,5065,Nequi
+2026-01-12,D1 El Bagre,El Bagre,CLI0167,Pasta Doria 500g,Granos,1,3932,3932,Efectivo
+2026-01-12,Ara Tumaco,Tumaco,CLI0203,Leche Alquería 1L,Lácteos,2,3770,7540,Nequi
+2026-01-12,Ara Tumaco,Tumaco,CLI0083,Azúcar Manuelita 1kg,Endulzantes,1,4601,4601,Efectivo
+2026-01-12,Ara Tumaco,Tumaco,CLI0086,Leche Alquería 1L,Lácteos,3,3868,11604,Efectivo
+2026-01-12,D1 Moniquirá,Moniquirá,CLI0277,Café Sello Rojo 250g,Bebidas,1,11699,11699,Efectivo
+2026-01-12,Ara Tumaco,Tumaco,CLI0229,Pasta Doria 500g,Granos,2,3856,7712,Nequi
+2026-01-12,Ara San Gil,San Gil,CLI0126,Crema dental Colgate,Aseo,1,6443,6443,Efectivo
+2026-01-12,D1 Acacías,Acacías,CLI0013,Frijol Rojo 500g,Granos,1,7809,7809,Efectivo
+2026-01-12,Ara San Gil,San Gil,CLI0245,Detergente Fab 1kg,Aseo,1,11218,11218,Efectivo
+2026-01-12,D1 El Bagre,El Bagre,CLI0178,Crema dental Colgate,Aseo,2,6605,13210,Nequi
+2026-01-12,D1 Moniquirá,Moniquirá,CLI0154,Azúcar Manuelita 1kg,Endulzantes,2,4671,9342,Efectivo
+2026-01-12,D1 Acacías,Acacías,CLI0220,Huevos AA x12,Proteínas,2,12720,25440,Efectivo
+2026-01-12,Ara Tumaco,Tumaco,CLI0023,Leche Alquería 1L,Lácteos,1,3792,3792,Efectivo
+2026-01-12,Ara Tumaco,Tumaco,CLI0098,Pan tajado Bimbo,Panadería,2,6770,13540,Nequi
+2026-01-12,Ara Tumaco,Tumaco,CLI0235,Yogurt Alpina 1L,Lácteos,1,7199,7199,Efectivo
+2026-01-13,Ara Tumaco,Tumaco,CLI0119,Crema dental Colgate,Aseo,3,6592,19776,Nequi
+2026-01-13,Ara Tumaco,Tumaco,CLI0043,Huevos AA x12,Proteínas,3,12409,37227,Tarjeta débito
+2026-01-13,D1 El Bagre,El Bagre,CLI0088,Arroz Diana 1kg,Granos,3,4528,13584,Bancolombia QR
+2026-01-13,D1 Acacías,Acacías,CLI0184,Arroz Diana 1kg,Granos,2,4601,9202,Efectivo
+2026-01-13,Ara San Gil,San Gil,CLI0029,Papel higiénico Familia x4,Aseo,3,9734,29202,Tarjeta débito
+2026-01-13,D1 Acacías,Acacías,CLI0180,Detergente Fab 1kg,Aseo,5,11091,55455,Efectivo
+2026-01-13,D1 El Bagre,El Bagre,CLI0140,Azúcar Manuelita 1kg,Endulzantes,1,4727,4727,Tarjeta débito
+2026-01-13,D1 Moniquirá,Moniquirá,CLI0249,Yogurt Alpina 1L,Lácteos,4,7372,29488,Efectivo
+2026-01-13,D1 Moniquirá,Moniquirá,CLI0142,Yogurt Alpina 1L,Lácteos,2,7380,14760,Efectivo
+2026-01-13,D1 El Bagre,El Bagre,CLI0080,Lentejas 500g,Granos,1,6080,6080,Tarjeta débito
+2026-01-13,D1 El Bagre,El Bagre,CLI0004,Pasta Doria 500g,Granos,1,3973,3973,Nequi
+2026-01-13,Ara San Gil,San Gil,CLI0244,Arroz Diana 1kg,Granos,6,4627,27762,Efectivo
+2026-01-13,D1 El Bagre,El Bagre,CLI0238,Azúcar Manuelita 1kg,Endulzantes,6,4706,28236,Nequi
+2026-01-14,D1 El Bagre,El Bagre,CLI0054,Azúcar Manuelita 1kg,Endulzantes,3,4663,13989,Efectivo
+2026-01-14,Ara San Gil,San Gil,CLI0114,Gaseosa Postobón 1.5L,Bebidas,4,5298,21192,Nequi
+2026-01-14,Ara San Gil,San Gil,CLI0227,Yogurt Alpina 1L,Lácteos,1,7332,7332,Nequi
+2026-01-14,D1 Acacías,Acacías,CLI0083,Pasta Doria 500g,Granos,2,3850,7700,Efectivo
+2026-01-14,D1 Moniquirá,Moniquirá,CLI0072,Gaseosa Postobón 1.5L,Bebidas,2,5314,10628,Daviplata
+2026-01-14,Ara Tumaco,Tumaco,CLI0156,Frijol Rojo 500g,Granos,2,7657,15314,Tarjeta débito
+2026-01-14,Ara San Gil,San Gil,CLI0073,Pan tajado Bimbo,Panadería,1,7101,7101,Bancolombia QR
+2026-01-14,Ara Tumaco,Tumaco,CLI0223,Azúcar Manuelita 1kg,Endulzantes,4,4654,18616,Daviplata
+2026-01-14,Ara San Gil,San Gil,CLI0152,Pasta Doria 500g,Granos,2,3933,7866,Bancolombia QR
+2026-01-14,D1 Acacías,Acacías,CLI0060,Yogurt Alpina 1L,Lácteos,3,7119,21357,Nequi
+2026-01-14,Ara Tumaco,Tumaco,CLI0195,Sardinas Van Camps,Enlatados,2,5121,10242,Efectivo
+2026-01-14,Ara San Gil,San Gil,CLI0287,Huevos AA x12,Proteínas,4,12564,50256,Daviplata
+2026-01-14,D1 Moniquirá,Moniquirá,CLI0069,Azúcar Manuelita 1kg,Endulzantes,1,4710,4710,Daviplata
+2026-01-14,D1 Acacías,Acacías,CLI0077,Atún Van Camps,Enlatados,5,6841,34205,Nequi
+2026-01-14,Ara San Gil,San Gil,CLI0105,Jabón Rey 300g,Aseo,1,3153,3153,Efectivo
+2026-01-14,Ara San Gil,San Gil,CLI0276,Detergente Fab 1kg,Aseo,1,11021,11021,Tarjeta débito
+2026-01-15,D1 Moniquirá,Moniquirá,CLI0270,Frijol Rojo 500g,Granos,2,7687,15374,Nequi
+2026-01-15,D1 Acacías,Acacías,CLI0148,Papel higiénico Familia x4,Aseo,5,10068,50340,Tarjeta débito
+2026-01-15,Ara Tumaco,Tumaco,CLI0245,Pasta Doria 500g,Granos,1,4009,4009,Efectivo
+2026-01-15,D1 Acacías,Acacías,CLI0045,Crema dental Colgate,Aseo,2,6673,13346,Nequi
+2026-01-15,Ara San Gil,San Gil,CLI0029,Sardinas Van Camps,Enlatados,4,5122,20488,Efectivo
+2026-01-15,D1 Acacías,Acacías,CLI0176,Yogurt Alpina 1L,Lácteos,1,7111,7111,Efectivo
+2026-01-15,Ara Tumaco,Tumaco,CLI0165,Detergente Fab 1kg,Aseo,3,11229,33687,Nequi
+2026-01-15,D1 El Bagre,El Bagre,CLI0203,Azúcar Manuelita 1kg,Endulzantes,1,4728,4728,Bancolombia QR
+2026-01-15,D1 El Bagre,El Bagre,CLI0227,Jabón Rey 300g,Aseo,3,3276,9828,Nequi
+2026-01-15,D1 Acacías,Acacías,CLI0273,Harina PAN 1kg,Granos,2,5216,10432,Nequi
+2026-01-15,D1 Moniquirá,Moniquirá,CLI0279,Pasta Doria 500g,Granos,4,3913,15652,Efectivo
+2026-01-15,Ara San Gil,San Gil,CLI0248,Azúcar Manuelita 1kg,Endulzantes,2,4579,9158,Efectivo
+2026-01-16,Ara Tumaco,Tumaco,CLI0148,Leche Alquería 1L,Lácteos,2,3822,7644,Efectivo
+2026-01-16,D1 Acacías,Acacías,CLI0197,Leche Alquería 1L,Lácteos,2,3858,7716,Efectivo
+2026-01-16,Ara Tumaco,Tumaco,CLI0053,Huevos AA x12,Proteínas,1,12548,12548,Efectivo
+2026-01-16,Ara San Gil,San Gil,CLI0068,Lentejas 500g,Granos,6,6217,37302,Efectivo
+2026-01-16,D1 Acacías,Acacías,CLI0021,Harina PAN 1kg,Granos,1,5305,5305,Daviplata
+2026-01-16,Ara Tumaco,Tumaco,CLI0191,Azúcar Manuelita 1kg,Endulzantes,2,4662,9324,Nequi
+2026-01-16,D1 El Bagre,El Bagre,CLI0136,Azúcar Manuelita 1kg,Endulzantes,1,4729,4729,Efectivo
+2026-01-16,Ara Tumaco,Tumaco,CLI0300,Aceite Girasol 1L,Aceites,2,8512,17024,Efectivo
+2026-01-16,D1 Acacías,Acacías,CLI0022,Gaseosa Postobón 1.5L,Bebidas,3,5457,16371,Nequi
+2026-01-17,D1 Acacías,Acacías,CLI0188,Pasta Doria 500g,Granos,6,3894,23364,Nequi
+2026-01-17,D1 El Bagre,El Bagre,CLI0066,Panela Cuadrada 500g,Endulzantes,1,4081,4081,Daviplata
+2026-01-17,D1 El Bagre,El Bagre,CLI0246,Panela Cuadrada 500g,Endulzantes,1,4031,4031,Daviplata
+2026-01-17,D1 El Bagre,El Bagre,CLI0285,Papel higiénico Familia x4,Aseo,3,10002,30006,Tarjeta débito
+2026-01-17,Ara Tumaco,Tumaco,CLI0079,Pan tajado Bimbo,Panadería,1,7076,7076,Efectivo
+2026-01-17,D1 Acacías,Acacías,CLI0090,Azúcar Manuelita 1kg,Endulzantes,1,4689,4689,Efectivo
+2026-01-17,D1 El Bagre,El Bagre,CLI0014,Yogurt Alpina 1L,Lácteos,1,7065,7065,Nequi
+2026-01-17,Ara San Gil,San Gil,CLI0090,Frijol Rojo 500g,Granos,1,7903,7903,Daviplata
+2026-01-18,Ara Tumaco,Tumaco,CLI0104,Frijol Rojo 500g,Granos,1,7770,7770,Nequi
+2026-01-18,Ara Tumaco,Tumaco,CLI0288,Yogurt Alpina 1L,Lácteos,1,7127,7127,Nequi
+2026-01-18,Ara San Gil,San Gil,CLI0192,Panela Cuadrada 500g,Endulzantes,1,4162,4162,Nequi
+2026-01-18,D1 El Bagre,El Bagre,CLI0209,Leche Alquería 1L,Lácteos,1,3753,3753,Nequi
+2026-01-18,Ara Tumaco,Tumaco,CLI0123,Pan tajado Bimbo,Panadería,1,6938,6938,Nequi
+2026-01-18,D1 Acacías,Acacías,CLI0108,Jabón Rey 300g,Aseo,1,3188,3188,Efectivo
+2026-01-18,D1 Moniquirá,Moniquirá,CLI0283,Gaseosa Postobón 1.5L,Bebidas,1,5416,5416,Efectivo
+2026-01-18,Ara Tumaco,Tumaco,CLI0077,Harina PAN 1kg,Granos,2,5155,10310,Efectivo
+2026-01-18,Ara Tumaco,Tumaco,CLI0068,Aceite Girasol 1L,Aceites,4,8751,35004,Efectivo
+2026-01-18,D1 Moniquirá,Moniquirá,CLI0115,Leche Alquería 1L,Lácteos,2,3757,7514,Nequi
+2026-01-18,D1 Acacías,Acacías,CLI0260,Jabón Rey 300g,Aseo,4,3259,13036,Efectivo
+2026-01-18,D1 El Bagre,El Bagre,CLI0296,Crema dental Colgate,Aseo,5,6446,32230,Nequi
+2026-01-18,Ara Tumaco,Tumaco,CLI0192,Yogurt Alpina 1L,Lácteos,2,7162,14324,Efectivo
+2026-01-18,Ara Tumaco,Tumaco,CLI0277,Lentejas 500g,Granos,5,6191,30955,Nequi
+2026-01-19,D1 Moniquirá,Moniquirá,CLI0013,Lentejas 500g,Granos,1,6243,6243,Efectivo
+2026-01-19,Ara San Gil,San Gil,CLI0226,Aceite Girasol 1L,Aceites,3,8573,25719,Efectivo
+2026-01-19,D1 Moniquirá,Moniquirá,CLI0227,Aceite Girasol 1L,Aceites,3,8452,25356,Efectivo
+2026-01-19,D1 Acacías,Acacías,CLI0227,Café Sello Rojo 250g,Bebidas,1,11776,11776,Efectivo
+2026-01-19,D1 El Bagre,El Bagre,CLI0197,Huevos AA x12,Proteínas,3,12773,38319,Efectivo
+2026-01-19,Ara San Gil,San Gil,CLI0072,Aceite Girasol 1L,Aceites,4,8451,33804,Nequi
+2026-01-19,Ara San Gil,San Gil,CLI0101,Lentejas 500g,Granos,1,6240,6240,Nequi
+2026-01-19,Ara San Gil,San Gil,CLI0239,Lentejas 500g,Granos,2,6273,12546,Nequi
+2026-01-19,D1 Moniquirá,Moniquirá,CLI0275,Crema dental Colgate,Aseo,1,6518,6518,Bancolombia QR
+2026-01-19,D1 El Bagre,El Bagre,CLI0048,Jabón Rey 300g,Aseo,1,3236,3236,Efectivo
+2026-01-19,Ara San Gil,San Gil,CLI0071,Detergente Fab 1kg,Aseo,2,11261,22522,Efectivo
+2026-01-20,D1 El Bagre,El Bagre,CLI0034,Café Sello Rojo 250g,Bebidas,2,11494,22988,Tarjeta débito
+2026-01-20,D1 Moniquirá,Moniquirá,CLI0177,Arroz Diana 1kg,Granos,3,4410,13230,Tarjeta débito
+2026-01-20,Ara Tumaco,Tumaco,CLI0106,Crema dental Colgate,Aseo,1,6665,6665,Nequi
+2026-01-20,D1 Moniquirá,Moniquirá,CLI0044,Arroz Diana 1kg,Granos,1,4518,4518,Bancolombia QR
+2026-01-20,Ara Tumaco,Tumaco,CLI0276,Detergente Fab 1kg,Aseo,3,11185,33555,Tarjeta débito
+2026-01-20,D1 El Bagre,El Bagre,CLI0003,Sardinas Van Camps,Enlatados,1,5090,5090,Efectivo
+2026-01-20,D1 Acacías,Acacías,CLI0270,Crema dental Colgate,Aseo,1,6644,6644,Daviplata
+2026-01-20,D1 Moniquirá,Moniquirá,CLI0001,Harina PAN 1kg,Granos,3,5236,15708,Nequi
+2026-01-20,D1 Moniquirá,Moniquirá,CLI0250,Huevos AA x12,Proteínas,1,12333,12333,Efectivo
+2026-01-20,Ara San Gil,San Gil,CLI0154,Jabón Rey 300g,Aseo,2,3194,6388,Efectivo
+2026-01-20,Ara Tumaco,Tumaco,CLI0194,Yogurt Alpina 1L,Lácteos,1,7230,7230,Daviplata
+2026-01-21,Ara Tumaco,Tumaco,CLI0077,Yogurt Alpina 1L,Lácteos,2,7310,14620,Efectivo
+2026-01-21,Ara San Gil,San Gil,CLI0072,Azúcar Manuelita 1kg,Endulzantes,1,4625,4625,Efectivo
+2026-01-21,Ara Tumaco,Tumaco,CLI0110,Yogurt Alpina 1L,Lácteos,1,7249,7249,Efectivo
+2026-01-21,D1 Moniquirá,Moniquirá,CLI0114,Lentejas 500g,Granos,1,6356,6356,Efectivo
+2026-01-21,D1 Moniquirá,Moniquirá,CLI0193,Leche Alquería 1L,Lácteos,5,3833,19165,Nequi
+2026-01-21,D1 Moniquirá,Moniquirá,CLI0044,Crema dental Colgate,Aseo,3,6604,19812,Nequi
+2026-01-21,Ara San Gil,San Gil,CLI0134,Leche Alquería 1L,Lácteos,1,3731,3731,Efectivo
+2026-01-21,D1 Acacías,Acacías,CLI0257,Azúcar Manuelita 1kg,Endulzantes,1,4665,4665,Efectivo
+2026-01-21,D1 Acacías,Acacías,CLI0119,Frijol Rojo 500g,Granos,2,7819,15638,Efectivo
+2026-01-21,D1 Moniquirá,Moniquirá,CLI0163,Panela Cuadrada 500g,Endulzantes,5,4132,20660,Efectivo
+2026-01-22,D1 Moniquirá,Moniquirá,CLI0060,Harina PAN 1kg,Granos,1,5162,5162,Nequi
+2026-01-22,D1 Acacías,Acacías,CLI0131,Azúcar Manuelita 1kg,Endulzantes,3,4671,14013,Efectivo
+2026-01-22,D1 Acacías,Acacías,CLI0141,Sardinas Van Camps,Enlatados,3,5005,15015,Efectivo
+2026-01-22,D1 El Bagre,El Bagre,CLI0015,Detergente Fab 1kg,Aseo,5,11165,55825,Efectivo
+2026-01-22,Ara Tumaco,Tumaco,CLI0073,Crema dental Colgate,Aseo,1,6569,6569,Nequi
+2026-01-22,D1 Moniquirá,Moniquirá,CLI0055,Azúcar Manuelita 1kg,Endulzantes,1,4647,4647,Efectivo
+2026-01-22,D1 El Bagre,El Bagre,CLI0292,Huevos AA x12,Proteínas,3,12740,38220,Tarjeta débito
+2026-01-22,D1 El Bagre,El Bagre,CLI0158,Detergente Fab 1kg,Aseo,2,11194,22388,Tarjeta débito
+2026-01-22,D1 Moniquirá,Moniquirá,CLI0061,Huevos AA x12,Proteínas,4,12718,50872,Daviplata
+2026-01-22,Ara Tumaco,Tumaco,CLI0223,Azúcar Manuelita 1kg,Endulzantes,3,4610,13830,Tarjeta débito
+2026-01-22,D1 Moniquirá,Moniquirá,CLI0069,Yogurt Alpina 1L,Lácteos,1,7115,7115,Nequi
+2026-01-22,Ara San Gil,San Gil,CLI0227,Yogurt Alpina 1L,Lácteos,1,7200,7200,Efectivo
+2026-01-22,D1 Moniquirá,Moniquirá,CLI0037,Frijol Rojo 500g,Granos,2,7890,15780,Tarjeta débito
+2026-01-22,Ara Tumaco,Tumaco,CLI0233,Arroz Diana 1kg,Granos,1,4631,4631,Daviplata
+2026-01-22,D1 El Bagre,El Bagre,CLI0110,Yogurt Alpina 1L,Lácteos,1,7058,7058,Nequi
+2026-01-22,D1 Moniquirá,Moniquirá,CLI0068,Lentejas 500g,Granos,1,6260,6260,Efectivo
+2026-01-23,Ara San Gil,San Gil,CLI0223,Atún Van Camps,Enlatados,1,6938,6938,Efectivo
+2026-01-23,Ara Tumaco,Tumaco,CLI0290,Lentejas 500g,Granos,3,6309,18927,Efectivo
+2026-01-23,D1 Acacías,Acacías,CLI0199,Atún Van Camps,Enlatados,1,6700,6700,Efectivo
+2026-01-23,D1 Acacías,Acacías,CLI0299,Detergente Fab 1kg,Aseo,2,11463,22926,Efectivo
+2026-01-23,D1 El Bagre,El Bagre,CLI0239,Jabón Rey 300g,Aseo,5,3234,16170,Daviplata
+2026-01-23,D1 Moniquirá,Moniquirá,CLI0195,Pasta Doria 500g,Granos,1,3835,3835,Tarjeta débito
+2026-01-23,Ara San Gil,San Gil,CLI0288,Crema dental Colgate,Aseo,2,6568,13136,Nequi
+2026-01-23,Ara Tumaco,Tumaco,CLI0266,Lentejas 500g,Granos,4,6079,24316,Bancolombia QR
+2026-01-23,D1 Acacías,Acacías,CLI0060,Crema dental Colgate,Aseo,2,6487,12974,Efectivo
+2026-01-23,Ara Tumaco,Tumaco,CLI0274,Gaseosa Postobón 1.5L,Bebidas,4,5328,21312,Nequi
+2026-01-23,D1 Moniquirá,Moniquirá,CLI0073,Arroz Diana 1kg,Granos,1,4577,4577,Efectivo
+2026-01-23,D1 El Bagre,El Bagre,CLI0102,Leche Alquería 1L,Lácteos,1,3889,3889,Nequi
+2026-01-23,Ara San Gil,San Gil,CLI0243,Café Sello Rojo 250g,Bebidas,5,11749,58745,Nequi
+2026-01-23,D1 El Bagre,El Bagre,CLI0200,Aceite Girasol 1L,Aceites,2,8741,17482,Efectivo
+2026-01-23,Ara Tumaco,Tumaco,CLI0166,Sardinas Van Camps,Enlatados,1,5089,5089,Daviplata
+2026-01-23,D1 El Bagre,El Bagre,CLI0046,Aceite Girasol 1L,Aceites,3,8583,25749,Nequi
+2026-01-24,D1 Moniquirá,Moniquirá,CLI0197,Huevos AA x12,Proteínas,1,12569,12569,Efectivo
+2026-01-24,Ara San Gil,San Gil,CLI0136,Gaseosa Postobón 1.5L,Bebidas,1,5491,5491,Efectivo
+2026-01-24,Ara Tumaco,Tumaco,CLI0300,Crema dental Colgate,Aseo,1,6550,6550,Tarjeta débito
+2026-01-24,Ara Tumaco,Tumaco,CLI0210,Gaseosa Postobón 1.5L,Bebidas,1,5419,5419,Efectivo
+2026-01-24,Ara San Gil,San Gil,CLI0213,Azúcar Manuelita 1kg,Endulzantes,3,4646,13938,Nequi
+2026-01-24,D1 Acacías,Acacías,CLI0233,Harina PAN 1kg,Granos,2,5161,10322,Bancolombia QR
+2026-01-25,D1 Moniquirá,Moniquirá,CLI0300,Gaseosa Postobón 1.5L,Bebidas,2,5413,10826,Efectivo
+2026-01-25,D1 Acacías,Acacías,CLI0282,Harina PAN 1kg,Granos,2,5270,10540,Efectivo
+2026-01-25,Ara Tumaco,Tumaco,CLI0145,Yogurt Alpina 1L,Lácteos,3,7315,21945,Efectivo
+2026-01-25,Ara San Gil,San Gil,CLI0102,Aceite Girasol 1L,Aceites,2,8436,16872,Tarjeta débito
+2026-01-25,D1 Moniquirá,Moniquirá,CLI0237,Lentejas 500g,Granos,1,6199,6199,Tarjeta débito
+2026-01-25,Ara Tumaco,Tumaco,CLI0040,Panela Cuadrada 500g,Endulzantes,4,4034,16136,Efectivo
+2026-01-25,D1 Acacías,Acacías,CLI0011,Lentejas 500g,Granos,1,6104,6104,Nequi
+2026-01-26,D1 Moniquirá,Moniquirá,CLI0218,Atún Van Camps,Enlatados,6,6866,41196,Efectivo
+2026-01-26,D1 Moniquirá,Moniquirá,CLI0016,Panela Cuadrada 500g,Endulzantes,4,4167,16668,Tarjeta débito
+2026-01-26,D1 Acacías,Acacías,CLI0243,Arroz Diana 1kg,Granos,2,4456,8912,Bancolombia QR
+2026-01-26,D1 Moniquirá,Moniquirá,CLI0173,Papel higiénico Familia x4,Aseo,4,9790,39160,Nequi
+2026-01-26,Ara Tumaco,Tumaco,CLI0160,Leche Alquería 1L,Lácteos,6,3823,22938,Nequi
+2026-01-26,Ara San Gil,San Gil,CLI0035,Detergente Fab 1kg,Aseo,5,11120,55600,Tarjeta débito
+2026-01-27,D1 Moniquirá,Moniquirá,CLI0177,Detergente Fab 1kg,Aseo,4,11056,44224,Efectivo
+2026-01-27,D1 Acacías,Acacías,CLI0017,Harina PAN 1kg,Granos,2,5134,10268,Efectivo
+2026-01-27,D1 El Bagre,El Bagre,CLI0092,Crema dental Colgate,Aseo,5,6593,32965,Efectivo
+2026-01-27,Ara Tumaco,Tumaco,CLI0293,Azúcar Manuelita 1kg,Endulzantes,1,4591,4591,Nequi
+2026-01-27,D1 Moniquirá,Moniquirá,CLI0048,Pan tajado Bimbo,Panadería,5,6930,34650,Tarjeta débito
+2026-01-27,D1 El Bagre,El Bagre,CLI0279,Frijol Rojo 500g,Granos,1,7949,7949,Daviplata
+2026-01-27,Ara Tumaco,Tumaco,CLI0023,Jabón Rey 300g,Aseo,3,3189,9567,Daviplata
+2026-01-27,D1 Moniquirá,Moniquirá,CLI0223,Crema dental Colgate,Aseo,5,6555,32775,Efectivo
+2026-01-27,D1 El Bagre,El Bagre,CLI0002,Atún Van Camps,Enlatados,1,6940,6940,Daviplata
+2026-01-27,D1 Acacías,Acacías,CLI0071,Crema dental Colgate,Aseo,1,6506,6506,Nequi
+2026-01-27,Ara San Gil,San Gil,CLI0055,Atún Van Camps,Enlatados,4,6947,27788,Efectivo
+2026-01-28,Ara San Gil,San Gil,CLI0105,Leche Alquería 1L,Lácteos,3,3865,11595,Tarjeta débito
+2026-01-28,D1 Moniquirá,Moniquirá,CLI0238,Frijol Rojo 500g,Granos,3,7765,23295,Bancolombia QR
+2026-01-28,Ara San Gil,San Gil,CLI0246,Azúcar Manuelita 1kg,Endulzantes,2,4576,9152,Efectivo
+2026-01-28,Ara San Gil,San Gil,CLI0073,Yogurt Alpina 1L,Lácteos,1,7244,7244,Nequi
+2026-01-28,D1 El Bagre,El Bagre,CLI0099,Leche Alquería 1L,Lácteos,1,3743,3743,Efectivo
+2026-01-28,Ara Tumaco,Tumaco,CLI0211,Detergente Fab 1kg,Aseo,4,11531,46124,Efectivo
+2026-01-28,Ara Tumaco,Tumaco,CLI0216,Café Sello Rojo 250g,Bebidas,4,11464,45856,Efectivo
+2026-01-28,D1 Moniquirá,Moniquirá,CLI0263,Huevos AA x12,Proteínas,1,12307,12307,Efectivo
+2026-01-28,D1 Moniquirá,Moniquirá,CLI0284,Arroz Diana 1kg,Granos,5,4583,22915,Tarjeta débito
+2026-01-28,Ara Tumaco,Tumaco,CLI0218,Frijol Rojo 500g,Granos,1,7957,7957,Tarjeta débito
+2026-01-28,Ara Tumaco,Tumaco,CLI0064,Atún Van Camps,Enlatados,1,6907,6907,Efectivo
+2026-01-28,D1 Acacías,Acacías,CLI0106,Frijol Rojo 500g,Granos,2,7802,15604,Efectivo
+2026-01-28,D1 El Bagre,El Bagre,CLI0100,Lentejas 500g,Granos,1,6131,6131,Nequi
+2026-01-28,Ara Tumaco,Tumaco,CLI0130,Pan tajado Bimbo,Panadería,1,6811,6811,Nequi
+2026-01-29,D1 El Bagre,El Bagre,CLI0091,Harina PAN 1kg,Granos,3,5194,15582,Efectivo
+2026-01-29,D1 Moniquirá,Moniquirá,CLI0040,Papel higiénico Familia x4,Aseo,3,9807,29421,Efectivo
+2026-01-29,D1 Acacías,Acacías,CLI0011,Aceite Girasol 1L,Aceites,5,8650,43250,Efectivo
+2026-01-29,Ara San Gil,San Gil,CLI0170,Detergente Fab 1kg,Aseo,1,11120,11120,Efectivo
+2026-01-29,D1 Moniquirá,Moniquirá,CLI0045,Atún Van Camps,Enlatados,2,6671,13342,Efectivo
+2026-01-29,D1 Acacías,Acacías,CLI0291,Pasta Doria 500g,Granos,3,4008,12024,Nequi
+2026-01-29,D1 El Bagre,El Bagre,CLI0091,Pasta Doria 500g,Granos,4,3891,15564,Tarjeta débito
+2026-01-29,Ara Tumaco,Tumaco,CLI0187,Café Sello Rojo 250g,Bebidas,2,11592,23184,Nequi
+2026-01-29,D1 El Bagre,El Bagre,CLI0254,Crema dental Colgate,Aseo,2,6424,12848,Daviplata
+2026-01-29,Ara Tumaco,Tumaco,CLI0082,Sardinas Van Camps,Enlatados,4,5068,20272,Daviplata
+2026-01-29,Ara San Gil,San Gil,CLI0005,Atún Van Camps,Enlatados,1,6755,6755,Efectivo
+2026-01-29,D1 Moniquirá,Moniquirá,CLI0100,Sardinas Van Camps,Enlatados,2,5137,10274,Daviplata
+2026-01-29,D1 Moniquirá,Moniquirá,CLI0088,Detergente Fab 1kg,Aseo,3,11063,33189,Bancolombia QR
+2026-01-29,D1 Moniquirá,Moniquirá,CLI0138,Aceite Girasol 1L,Aceites,1,8427,8427,Efectivo
+2026-01-30,Ara Tumaco,Tumaco,CLI0282,Harina PAN 1kg,Granos,2,5122,10244,Daviplata
+2026-01-30,D1 Acacías,Acacías,CLI0103,Café Sello Rojo 250g,Bebidas,1,11400,11400,Efectivo
+2026-01-30,Ara Tumaco,Tumaco,CLI0295,Pasta Doria 500g,Granos,3,3890,11670,Tarjeta débito
+2026-01-30,D1 Acacías,Acacías,CLI0190,Pasta Doria 500g,Granos,2,3876,7752,Efectivo
+2026-01-30,Ara Tumaco,Tumaco,CLI0007,Pasta Doria 500g,Granos,1,3914,3914,Tarjeta débito
+2026-01-30,Ara San Gil,San Gil,CLI0058,Lentejas 500g,Granos,1,6183,6183,Bancolombia QR
+2026-01-30,Ara Tumaco,Tumaco,CLI0102,Harina PAN 1kg,Granos,2,5144,10288,Efectivo
+2026-01-30,D1 Acacías,Acacías,CLI0024,Aceite Girasol 1L,Aceites,2,8642,17284,Efectivo
+2026-01-30,D1 Acacías,Acacías,CLI0195,Sardinas Van Camps,Enlatados,2,5120,10240,Daviplata
+2026-01-30,D1 El Bagre,El Bagre,CLI0168,Café Sello Rojo 250g,Bebidas,1,11506,11506,Nequi
+2026-01-30,D1 El Bagre,El Bagre,CLI0242,Arroz Diana 1kg,Granos,4,4419,17676,Efectivo
+2026-01-31,D1 El Bagre,El Bagre,CLI0015,Café Sello Rojo 250g,Bebidas,2,11733,23466,Tarjeta débito
+2026-01-31,Ara San Gil,San Gil,CLI0031,Frijol Rojo 500g,Granos,1,7833,7833,Efectivo
+2026-01-31,Ara Tumaco,Tumaco,CLI0136,Harina PAN 1kg,Granos,3,5150,15450,Efectivo
+2026-01-31,Ara San Gil,San Gil,CLI0220,Sardinas Van Camps,Enlatados,4,5173,20692,Nequi
+2026-01-31,D1 El Bagre,El Bagre,CLI0175,Papel higiénico Familia x4,Aseo,6,9872,59232,Efectivo
+2026-01-31,D1 Moniquirá,Moniquirá,CLI0293,Gaseosa Postobón 1.5L,Bebidas,1,5349,5349,Bancolombia QR
+2026-01-31,D1 Moniquirá,Moniquirá,CLI0283,Gaseosa Postobón 1.5L,Bebidas,1,5452,5452,Tarjeta débito
+2026-01-31,D1 Moniquirá,Moniquirá,CLI0218,Gaseosa Postobón 1.5L,Bebidas,1,5550,5550,Efectivo
+2026-01-31,D1 Acacías,Acacías,CLI0039,Huevos AA x12,Proteínas,1,12409,12409,Efectivo
+2026-01-31,D1 Acacías,Acacías,CLI0249,Papel higiénico Familia x4,Aseo,5,10034,50170,Efectivo
+2026-01-31,Ara Tumaco,Tumaco,CLI0258,Crema dental Colgate,Aseo,5,6395,31975,Daviplata
+2026-01-31,Ara Tumaco,Tumaco,CLI0283,Arroz Diana 1kg,Granos,2,4491,8982,Nequi
+2026-01-31,Ara Tumaco,Tumaco,CLI0203,Café Sello Rojo 250g,Bebidas,3,11278,33834,Nequi
+2026-02-01,Ara San Gil,San Gil,CLI0050,Arroz Diana 1kg,Granos,1,4448,4448,Efectivo
+2026-02-01,Ara Tumaco,Tumaco,CLI0161,Pasta Doria 500g,Granos,2,3973,7946,Tarjeta débito
+2026-02-01,D1 Moniquirá,Moniquirá,CLI0271,Crema dental Colgate,Aseo,4,6421,25684,Daviplata
+2026-02-01,D1 Moniquirá,Moniquirá,CLI0015,Lentejas 500g,Granos,1,6270,6270,Tarjeta débito
+2026-02-01,D1 El Bagre,El Bagre,CLI0155,Pan tajado Bimbo,Panadería,1,6820,6820,Efectivo
+2026-02-01,D1 Acacías,Acacías,CLI0029,Pasta Doria 500g,Granos,2,3907,7814,Daviplata
+2026-02-01,D1 Acacías,Acacías,CLI0079,Panela Cuadrada 500g,Endulzantes,1,4072,4072,Daviplata
+2026-02-01,D1 Moniquirá,Moniquirá,CLI0077,Frijol Rojo 500g,Granos,4,7869,31476,Nequi
+2026-02-01,Ara Tumaco,Tumaco,CLI0145,Lentejas 500g,Granos,2,6238,12476,Efectivo
+2026-02-01,D1 Acacías,Acacías,CLI0287,Lentejas 500g,Granos,2,6117,12234,Nequi
+2026-02-01,D1 El Bagre,El Bagre,CLI0237,Harina PAN 1kg,Granos,1,5239,5239,Efectivo
+2026-02-01,D1 Acacías,Acacías,CLI0080,Aceite Girasol 1L,Aceites,2,8576,17152,Nequi
+2026-02-01,Ara San Gil,San Gil,CLI0082,Café Sello Rojo 250g,Bebidas,3,11806,35418,Efectivo
+2026-02-01,Ara San Gil,San Gil,CLI0251,Café Sello Rojo 250g,Bebidas,3,11746,35238,Nequi
+2026-02-02,Ara San Gil,San Gil,CLI0052,Lentejas 500g,Granos,1,6382,6382,Nequi
+2026-02-02,D1 Acacías,Acacías,CLI0157,Azúcar Manuelita 1kg,Endulzantes,2,4660,9320,Efectivo
+2026-02-02,D1 Acacías,Acacías,CLI0054,Azúcar Manuelita 1kg,Endulzantes,1,4689,4689,Daviplata
+2026-02-02,D1 Acacías,Acacías,CLI0166,Café Sello Rojo 250g,Bebidas,5,11538,57690,Efectivo
+2026-02-02,D1 Acacías,Acacías,CLI0180,Gaseosa Postobón 1.5L,Bebidas,2,5297,10594,Bancolombia QR
+2026-02-02,Ara San Gil,San Gil,CLI0058,Detergente Fab 1kg,Aseo,4,11133,44532,Efectivo
+2026-02-02,D1 Acacías,Acacías,CLI0086,Arroz Diana 1kg,Granos,1,4420,4420,Efectivo
+2026-02-02,Ara Tumaco,Tumaco,CLI0072,Gaseosa Postobón 1.5L,Bebidas,3,5416,16248,Efectivo
+2026-02-03,D1 Acacías,Acacías,CLI0244,Huevos AA x12,Proteínas,2,12713,25426,Daviplata
+2026-02-03,D1 Moniquirá,Moniquirá,CLI0092,Gaseosa Postobón 1.5L,Bebidas,2,5325,10650,Efectivo
+2026-02-03,D1 El Bagre,El Bagre,CLI0118,Huevos AA x12,Proteínas,5,12302,61510,Efectivo
+2026-02-03,D1 Acacías,Acacías,CLI0229,Aceite Girasol 1L,Aceites,2,8360,16720,Efectivo
+2026-02-03,Ara San Gil,San Gil,CLI0175,Frijol Rojo 500g,Granos,2,7841,15682,Nequi
+2026-02-03,Ara San Gil,San Gil,CLI0044,Gaseosa Postobón 1.5L,Bebidas,2,5340,10680,Efectivo
+2026-02-03,Ara San Gil,San Gil,CLI0154,Café Sello Rojo 250g,Bebidas,1,11407,11407,Nequi
+2026-02-04,D1 Moniquirá,Moniquirá,CLI0275,Jabón Rey 300g,Aseo,3,3172,9516,Efectivo
+2026-02-04,D1 Acacías,Acacías,CLI0263,Huevos AA x12,Proteínas,1,12304,12304,Nequi
+2026-02-04,Ara San Gil,San Gil,CLI0096,Leche Alquería 1L,Lácteos,3,3786,11358,Nequi
+2026-02-04,Ara San Gil,San Gil,CLI0253,Lentejas 500g,Granos,1,6301,6301,Efectivo
+2026-02-04,Ara Tumaco,Tumaco,CLI0209,Detergente Fab 1kg,Aseo,1,11337,11337,Efectivo
+2026-02-04,Ara San Gil,San Gil,CLI0103,Leche Alquería 1L,Lácteos,1,3796,3796,Nequi
+2026-02-04,Ara Tumaco,Tumaco,CLI0248,Huevos AA x12,Proteínas,1,12289,12289,Efectivo
+2026-02-04,D1 Acacías,Acacías,CLI0251,Crema dental Colgate,Aseo,4,6605,26420,Nequi
+2026-02-04,D1 Moniquirá,Moniquirá,CLI0071,Leche Alquería 1L,Lácteos,1,3825,3825,Efectivo
+2026-02-04,Ara Tumaco,Tumaco,CLI0215,Papel higiénico Familia x4,Aseo,1,9673,9673,Bancolombia QR
+2026-02-04,D1 Acacías,Acacías,CLI0280,Frijol Rojo 500g,Granos,2,7674,15348,Tarjeta débito
+2026-02-04,Ara San Gil,San Gil,CLI0252,Café Sello Rojo 250g,Bebidas,2,11790,23580,Nequi
+2026-02-05,Ara San Gil,San Gil,CLI0014,Huevos AA x12,Proteínas,3,12587,37761,Efectivo
+2026-02-05,D1 Moniquirá,Moniquirá,CLI0016,Lentejas 500g,Granos,2,6232,12464,Efectivo
+2026-02-05,D1 Acacías,Acacías,CLI0186,Azúcar Manuelita 1kg,Endulzantes,1,4557,4557,Efectivo
+2026-02-05,D1 Acacías,Acacías,CLI0191,Aceite Girasol 1L,Aceites,4,8721,34884,Nequi
+2026-02-05,D1 Acacías,Acacías,CLI0082,Gaseosa Postobón 1.5L,Bebidas,3,5434,16302,Bancolombia QR
+2026-02-05,D1 Acacías,Acacías,CLI0082,Panela Cuadrada 500g,Endulzantes,1,4155,4155,Nequi
+2026-02-05,D1 Acacías,Acacías,CLI0063,Panela Cuadrada 500g,Endulzantes,2,4094,8188,Nequi
+2026-02-05,D1 El Bagre,El Bagre,CLI0286,Papel higiénico Familia x4,Aseo,4,9999,39996,Bancolombia QR
+2026-02-05,Ara San Gil,San Gil,CLI0176,Leche Alquería 1L,Lácteos,2,3885,7770,Efectivo
+2026-02-05,D1 Acacías,Acacías,CLI0016,Jabón Rey 300g,Aseo,4,3276,13104,Tarjeta débito
+2026-02-05,Ara Tumaco,Tumaco,CLI0114,Harina PAN 1kg,Granos,5,5351,26755,Efectivo
+2026-02-05,D1 Moniquirá,Moniquirá,CLI0126,Lentejas 500g,Granos,1,6349,6349,Nequi
+2026-02-05,Ara Tumaco,Tumaco,CLI0032,Café Sello Rojo 250g,Bebidas,3,11417,34251,Efectivo
+2026-02-05,D1 El Bagre,El Bagre,CLI0135,Yogurt Alpina 1L,Lácteos,2,7113,14226,Efectivo
+2026-02-05,Ara San Gil,San Gil,CLI0003,Detergente Fab 1kg,Aseo,2,11515,23030,Efectivo
+2026-02-06,Ara Tumaco,Tumaco,CLI0112,Yogurt Alpina 1L,Lácteos,2,7294,14588,Efectivo
+2026-02-06,D1 El Bagre,El Bagre,CLI0149,Jabón Rey 300g,Aseo,4,3202,12808,Efectivo
+2026-02-06,Ara San Gil,San Gil,CLI0141,Gaseosa Postobón 1.5L,Bebidas,1,5377,5377,Bancolombia QR
+2026-02-06,D1 Moniquirá,Moniquirá,CLI0102,Lentejas 500g,Granos,1,6098,6098,Efectivo
+2026-02-06,D1 Acacías,Acacías,CLI0177,Sardinas Van Camps,Enlatados,1,5170,5170,Bancolombia QR
+2026-02-06,D1 Acacías,Acacías,CLI0110,Pasta Doria 500g,Granos,4,3831,15324,Daviplata
+2026-02-06,Ara Tumaco,Tumaco,CLI0022,Pasta Doria 500g,Granos,6,3954,23724,Nequi
+2026-02-06,D1 El Bagre,El Bagre,CLI0154,Harina PAN 1kg,Granos,5,5115,25575,Bancolombia QR
+2026-02-06,D1 Acacías,Acacías,CLI0229,Pan tajado Bimbo,Panadería,1,7045,7045,Tarjeta débito
+2026-02-06,D1 Moniquirá,Moniquirá,CLI0278,Huevos AA x12,Proteínas,2,12774,25548,Efectivo
+2026-02-06,Ara San Gil,San Gil,CLI0079,Harina PAN 1kg,Granos,2,5314,10628,Nequi
+2026-02-06,D1 Acacías,Acacías,CLI0156,Jabón Rey 300g,Aseo,5,3167,15835,Efectivo
+2026-02-06,Ara San Gil,San Gil,CLI0087,Aceite Girasol 1L,Aceites,2,8663,17326,Nequi
+2026-02-06,Ara Tumaco,Tumaco,CLI0245,Yogurt Alpina 1L,Lácteos,5,7058,35290,Bancolombia QR
+2026-02-06,D1 El Bagre,El Bagre,CLI0004,Yogurt Alpina 1L,Lácteos,1,7203,7203,Daviplata
+2026-02-07,Ara Tumaco,Tumaco,CLI0026,Huevos AA x12,Proteínas,1,12332,12332,Nequi
+2026-02-07,D1 Moniquirá,Moniquirá,CLI0219,Leche Alquería 1L,Lácteos,2,3739,7478,Efectivo
+2026-02-07,Ara Tumaco,Tumaco,CLI0264,Harina PAN 1kg,Granos,1,5351,5351,Bancolombia QR
+2026-02-07,D1 Moniquirá,Moniquirá,CLI0116,Leche Alquería 1L,Lácteos,1,3812,3812,Daviplata
+2026-02-07,D1 Acacías,Acacías,CLI0130,Frijol Rojo 500g,Granos,1,7906,7906,Efectivo
+2026-02-07,D1 Acacías,Acacías,CLI0037,Papel higiénico Familia x4,Aseo,1,9846,9846,Nequi
+2026-02-07,D1 El Bagre,El Bagre,CLI0049,Jabón Rey 300g,Aseo,2,3288,6576,Tarjeta débito
+2026-02-07,Ara San Gil,San Gil,CLI0243,Pasta Doria 500g,Granos,1,3956,3956,Nequi
+2026-02-07,D1 Acacías,Acacías,CLI0287,Azúcar Manuelita 1kg,Endulzantes,6,4715,28290,Efectivo
+2026-02-07,D1 El Bagre,El Bagre,CLI0049,Panela Cuadrada 500g,Endulzantes,3,4123,12369,Efectivo
+2026-02-08,D1 El Bagre,El Bagre,CLI0103,Café Sello Rojo 250g,Bebidas,5,11679,58395,Nequi
+2026-02-08,D1 Moniquirá,Moniquirá,CLI0069,Lentejas 500g,Granos,2,6301,12602,Efectivo
+2026-02-08,Ara San Gil,San Gil,CLI0079,Leche Alquería 1L,Lácteos,2,3733,7466,Tarjeta débito
+2026-02-08,D1 Acacías,Acacías,CLI0281,Frijol Rojo 500g,Granos,2,7955,15910,Daviplata
+2026-02-08,D1 Acacías,Acacías,CLI0029,Aceite Girasol 1L,Aceites,1,8369,8369,Nequi
+2026-02-08,Ara San Gil,San Gil,CLI0255,Huevos AA x12,Proteínas,1,12727,12727,Efectivo
+2026-02-08,D1 Acacías,Acacías,CLI0116,Papel higiénico Familia x4,Aseo,3,9662,28986,Nequi
+2026-02-08,Ara San Gil,San Gil,CLI0266,Harina PAN 1kg,Granos,3,5179,15537,Efectivo
+2026-02-08,D1 Acacías,Acacías,CLI0061,Lentejas 500g,Granos,4,6157,24628,Efectivo
+2026-02-08,Ara San Gil,San Gil,CLI0104,Pan tajado Bimbo,Panadería,1,6866,6866,Daviplata
+2026-02-08,D1 El Bagre,El Bagre,CLI0284,Crema dental Colgate,Aseo,1,6586,6586,Nequi
+2026-02-08,D1 Moniquirá,Moniquirá,CLI0204,Detergente Fab 1kg,Aseo,1,11506,11506,Efectivo
+2026-02-08,Ara Tumaco,Tumaco,CLI0238,Panela Cuadrada 500g,Endulzantes,1,4159,4159,Efectivo
+2026-02-08,Ara Tumaco,Tumaco,CLI0079,Yogurt Alpina 1L,Lácteos,1,7322,7322,Daviplata
+2026-02-09,Ara San Gil,San Gil,CLI0024,Leche Alquería 1L,Lácteos,2,3796,7592,Efectivo
+2026-02-09,Ara Tumaco,Tumaco,CLI0233,Papel higiénico Familia x4,Aseo,1,9632,9632,Efectivo
+2026-02-09,Ara San Gil,San Gil,CLI0071,Atún Van Camps,Enlatados,3,6780,20340,Efectivo
+2026-02-09,Ara Tumaco,Tumaco,CLI0047,Lentejas 500g,Granos,1,6087,6087,Efectivo
+2026-02-09,D1 Moniquirá,Moniquirá,CLI0104,Lentejas 500g,Granos,1,6165,6165,Tarjeta débito
+2026-02-09,D1 Moniquirá,Moniquirá,CLI0059,Papel higiénico Familia x4,Aseo,1,9767,9767,Nequi
+2026-02-09,D1 Moniquirá,Moniquirá,CLI0241,Azúcar Manuelita 1kg,Endulzantes,2,4625,9250,Efectivo
+2026-02-09,D1 El Bagre,El Bagre,CLI0059,Arroz Diana 1kg,Granos,1,4534,4534,Bancolombia QR
+2026-02-09,Ara San Gil,San Gil,CLI0075,Azúcar Manuelita 1kg,Endulzantes,6,4649,27894,Efectivo
+2026-02-09,D1 El Bagre,El Bagre,CLI0107,Detergente Fab 1kg,Aseo,6,11009,66054,Efectivo
+2026-02-09,Ara Tumaco,Tumaco,CLI0116,Azúcar Manuelita 1kg,Endulzantes,2,4608,9216,Efectivo
+2026-02-09,Ara San Gil,San Gil,CLI0025,Jabón Rey 300g,Aseo,1,3172,3172,Efectivo
+2026-02-09,D1 El Bagre,El Bagre,CLI0061,Azúcar Manuelita 1kg,Endulzantes,1,4686,4686,Efectivo
+2026-02-10,Ara Tumaco,Tumaco,CLI0104,Café Sello Rojo 250g,Bebidas,1,11452,11452,Efectivo
+2026-02-10,Ara San Gil,San Gil,CLI0075,Azúcar Manuelita 1kg,Endulzantes,1,4579,4579,Tarjeta débito
+2026-02-10,D1 El Bagre,El Bagre,CLI0051,Arroz Diana 1kg,Granos,4,4561,18244,Efectivo
+2026-02-10,D1 Acacías,Acacías,CLI0232,Jabón Rey 300g,Aseo,2,3202,6404,Efectivo
+2026-02-10,Ara Tumaco,Tumaco,CLI0242,Huevos AA x12,Proteínas,1,12508,12508,Nequi
+2026-02-10,Ara Tumaco,Tumaco,CLI0235,Detergente Fab 1kg,Aseo,1,11273,11273,Nequi
+2026-02-10,Ara Tumaco,Tumaco,CLI0051,Crema dental Colgate,Aseo,4,6451,25804,Efectivo
+2026-02-10,Ara San Gil,San Gil,CLI0146,Papel higiénico Familia x4,Aseo,1,9739,9739,Nequi
+2026-02-10,D1 Moniquirá,Moniquirá,CLI0144,Gaseosa Postobón 1.5L,Bebidas,3,5553,16659,Efectivo
+2026-02-10,Ara San Gil,San Gil,CLI0185,Papel higiénico Familia x4,Aseo,2,9952,19904,Efectivo
+2026-02-10,D1 Moniquirá,Moniquirá,CLI0266,Papel higiénico Familia x4,Aseo,1,10074,10074,Efectivo
+2026-02-10,D1 El Bagre,El Bagre,CLI0194,Azúcar Manuelita 1kg,Endulzantes,1,4693,4693,Efectivo
+2026-02-10,D1 Moniquirá,Moniquirá,CLI0039,Leche Alquería 1L,Lácteos,1,3738,3738,Efectivo
+2026-02-11,Ara Tumaco,Tumaco,CLI0051,Detergente Fab 1kg,Aseo,2,11273,22546,Nequi
+2026-02-11,Ara Tumaco,Tumaco,CLI0067,Café Sello Rojo 250g,Bebidas,2,11333,22666,Efectivo
+2026-02-11,D1 Acacías,Acacías,CLI0110,Sardinas Van Camps,Enlatados,1,5137,5137,Bancolombia QR
+2026-02-11,Ara San Gil,San Gil,CLI0142,Gaseosa Postobón 1.5L,Bebidas,3,5349,16047,Efectivo
+2026-02-11,D1 El Bagre,El Bagre,CLI0131,Papel higiénico Familia x4,Aseo,1,9879,9879,Daviplata
+2026-02-11,Ara San Gil,San Gil,CLI0247,Aceite Girasol 1L,Aceites,2,8646,17292,Efectivo
+2026-02-11,D1 El Bagre,El Bagre,CLI0281,Huevos AA x12,Proteínas,1,12291,12291,Nequi
+2026-02-11,Ara Tumaco,Tumaco,CLI0001,Aceite Girasol 1L,Aceites,3,8368,25104,Tarjeta débito
+2026-02-11,D1 Acacías,Acacías,CLI0284,Jabón Rey 300g,Aseo,2,3261,6522,Efectivo
+2026-02-11,Ara Tumaco,Tumaco,CLI0237,Gaseosa Postobón 1.5L,Bebidas,2,5300,10600,Efectivo
+2026-02-11,D1 Acacías,Acacías,CLI0156,Yogurt Alpina 1L,Lácteos,1,7220,7220,Efectivo
+2026-02-11,D1 El Bagre,El Bagre,CLI0212,Panela Cuadrada 500g,Endulzantes,2,4180,8360,Efectivo
+2026-02-11,D1 El Bagre,El Bagre,CLI0235,Arroz Diana 1kg,Granos,4,4605,18420,Efectivo
+2026-02-12,D1 Moniquirá,Moniquirá,CLI0117,Frijol Rojo 500g,Granos,4,7806,31224,Tarjeta débito
+2026-02-12,D1 Acacías,Acacías,CLI0098,Lentejas 500g,Granos,1,6338,6338,Daviplata
+2026-02-12,D1 Acacías,Acacías,CLI0201,Sardinas Van Camps,Enlatados,5,5167,25835,Efectivo
+2026-02-12,D1 Moniquirá,Moniquirá,CLI0121,Sardinas Van Camps,Enlatados,1,5182,5182,Nequi
+2026-02-12,D1 Acacías,Acacías,CLI0211,Gaseosa Postobón 1.5L,Bebidas,2,5474,10948,Nequi
+2026-02-12,D1 Moniquirá,Moniquirá,CLI0237,Jabón Rey 300g,Aseo,1,3264,3264,Nequi
+2026-02-12,D1 Moniquirá,Moniquirá,CLI0079,Yogurt Alpina 1L,Lácteos,1,7085,7085,Efectivo
+2026-02-12,Ara San Gil,San Gil,CLI0294,Arroz Diana 1kg,Granos,1,4412,4412,Efectivo
+2026-02-12,Ara Tumaco,Tumaco,CLI0070,Café Sello Rojo 250g,Bebidas,4,11517,46068,Nequi
+2026-02-12,D1 Acacías,Acacías,CLI0140,Sardinas Van Camps,Enlatados,1,5190,5190,Efectivo
+2026-02-12,Ara Tumaco,Tumaco,CLI0266,Leche Alquería 1L,Lácteos,1,3726,3726,Nequi
+2026-02-12,Ara Tumaco,Tumaco,CLI0012,Aceite Girasol 1L,Aceites,3,8373,25119,Daviplata
+2026-02-12,Ara Tumaco,Tumaco,CLI0168,Pan tajado Bimbo,Panadería,2,6919,13838,Nequi
+2026-02-12,Ara San Gil,San Gil,CLI0298,Yogurt Alpina 1L,Lácteos,2,7096,14192,Bancolombia QR
+2026-02-12,D1 Acacías,Acacías,CLI0046,Papel higiénico Familia x4,Aseo,1,9773,9773,Nequi
+2026-02-12,Ara Tumaco,Tumaco,CLI0282,Gaseosa Postobón 1.5L,Bebidas,5,5369,26845,Tarjeta débito
+2026-02-13,Ara San Gil,San Gil,CLI0184,Yogurt Alpina 1L,Lácteos,2,7285,14570,Bancolombia QR
+2026-02-13,Ara San Gil,San Gil,CLI0073,Café Sello Rojo 250g,Bebidas,1,11304,11304,Daviplata
+2026-02-13,Ara Tumaco,Tumaco,CLI0207,Azúcar Manuelita 1kg,Endulzantes,1,4680,4680,Tarjeta débito
+2026-02-13,Ara San Gil,San Gil,CLI0034,Aceite Girasol 1L,Aceites,4,8437,33748,Efectivo
+2026-02-13,Ara Tumaco,Tumaco,CLI0093,Sardinas Van Camps,Enlatados,6,5225,31350,Efectivo
+2026-02-13,Ara Tumaco,Tumaco,CLI0051,Pan tajado Bimbo,Panadería,1,6869,6869,Daviplata
+2026-02-14,D1 Acacías,Acacías,CLI0073,Harina PAN 1kg,Granos,2,5322,10644,Efectivo
+2026-02-14,D1 Acacías,Acacías,CLI0066,Sardinas Van Camps,Enlatados,6,5000,30000,Efectivo
+2026-02-14,Ara Tumaco,Tumaco,CLI0012,Lentejas 500g,Granos,1,6304,6304,Efectivo
+2026-02-14,Ara San Gil,San Gil,CLI0112,Huevos AA x12,Proteínas,2,12824,25648,Efectivo
+2026-02-14,Ara Tumaco,Tumaco,CLI0154,Leche Alquería 1L,Lácteos,2,3807,7614,Efectivo
+2026-02-14,D1 Moniquirá,Moniquirá,CLI0047,Harina PAN 1kg,Granos,1,5313,5313,Tarjeta débito
+2026-02-14,D1 Acacías,Acacías,CLI0102,Frijol Rojo 500g,Granos,4,7691,30764,Bancolombia QR
+2026-02-14,D1 El Bagre,El Bagre,CLI0150,Jabón Rey 300g,Aseo,1,3231,3231,Bancolombia QR
+2026-02-15,D1 Acacías,Acacías,CLI0205,Café Sello Rojo 250g,Bebidas,3,11427,34281,Efectivo
+2026-02-15,Ara Tumaco,Tumaco,CLI0247,Crema dental Colgate,Aseo,2,6422,12844,Tarjeta débito
+2026-02-15,D1 El Bagre,El Bagre,CLI0145,Leche Alquería 1L,Lácteos,2,3779,7558,Nequi
+2026-02-15,D1 Moniquirá,Moniquirá,CLI0221,Yogurt Alpina 1L,Lácteos,1,7412,7412,Efectivo
+2026-02-15,Ara San Gil,San Gil,CLI0151,Jabón Rey 300g,Aseo,2,3279,6558,Efectivo
+2026-02-15,D1 Acacías,Acacías,CLI0259,Gaseosa Postobón 1.5L,Bebidas,3,5328,15984,Bancolombia QR
+2026-02-15,D1 Acacías,Acacías,CLI0202,Crema dental Colgate,Aseo,1,6651,6651,Daviplata
+2026-02-15,Ara San Gil,San Gil,CLI0088,Jabón Rey 300g,Aseo,2,3248,6496,Efectivo
+2026-02-15,D1 Acacías,Acacías,CLI0259,Café Sello Rojo 250g,Bebidas,5,11572,57860,Nequi
+2026-02-15,Ara San Gil,San Gil,CLI0035,Pan tajado Bimbo,Panadería,2,7031,14062,Nequi
+2026-02-15,D1 El Bagre,El Bagre,CLI0067,Arroz Diana 1kg,Granos,4,4604,18416,Daviplata
+2026-02-16,Ara Tumaco,Tumaco,CLI0146,Lentejas 500g,Granos,1,6373,6373,Efectivo
+2026-02-16,D1 El Bagre,El Bagre,CLI0247,Pan tajado Bimbo,Panadería,4,7077,28308,Efectivo
+2026-02-16,D1 El Bagre,El Bagre,CLI0265,Panela Cuadrada 500g,Endulzantes,1,4123,4123,Tarjeta débito
+2026-02-16,Ara Tumaco,Tumaco,CLI0186,Azúcar Manuelita 1kg,Endulzantes,1,4518,4518,Nequi
+2026-02-16,D1 El Bagre,El Bagre,CLI0104,Café Sello Rojo 250g,Bebidas,2,11316,22632,Daviplata
+2026-02-16,Ara San Gil,San Gil,CLI0071,Yogurt Alpina 1L,Lácteos,2,7309,14618,Daviplata
+2026-02-16,D1 Acacías,Acacías,CLI0287,Azúcar Manuelita 1kg,Endulzantes,1,4556,4556,Efectivo
+2026-02-16,Ara Tumaco,Tumaco,CLI0215,Huevos AA x12,Proteínas,6,12361,74166,Efectivo
+2026-02-16,D1 El Bagre,El Bagre,CLI0182,Harina PAN 1kg,Granos,5,5210,26050,Efectivo
+2026-02-16,Ara Tumaco,Tumaco,CLI0064,Panela Cuadrada 500g,Endulzantes,5,4212,21060,Nequi
+2026-02-17,D1 Moniquirá,Moniquirá,CLI0299,Sardinas Van Camps,Enlatados,4,5072,20288,Nequi
+2026-02-17,D1 Acacías,Acacías,CLI0252,Café Sello Rojo 250g,Bebidas,1,11739,11739,Efectivo
+2026-02-17,Ara Tumaco,Tumaco,CLI0277,Lentejas 500g,Granos,5,6345,31725,Efectivo
+2026-02-17,Ara San Gil,San Gil,CLI0177,Atún Van Camps,Enlatados,1,6855,6855,Efectivo
+2026-02-17,Ara Tumaco,Tumaco,CLI0242,Panela Cuadrada 500g,Endulzantes,4,4173,16692,Efectivo
+2026-02-17,D1 Moniquirá,Moniquirá,CLI0204,Lentejas 500g,Granos,2,6312,12624,Nequi
+2026-02-17,D1 El Bagre,El Bagre,CLI0271,Lentejas 500g,Granos,1,6219,6219,Efectivo
+2026-02-17,D1 Acacías,Acacías,CLI0031,Papel higiénico Familia x4,Aseo,1,9681,9681,Nequi
+2026-02-17,D1 El Bagre,El Bagre,CLI0043,Leche Alquería 1L,Lácteos,2,3859,7718,Efectivo
+2026-02-17,D1 Moniquirá,Moniquirá,CLI0014,Leche Alquería 1L,Lácteos,2,3910,7820,Daviplata
+2026-02-17,Ara San Gil,San Gil,CLI0200,Frijol Rojo 500g,Granos,1,7988,7988,Efectivo
+2026-02-18,Ara San Gil,San Gil,CLI0075,Panela Cuadrada 500g,Endulzantes,2,4114,8228,Tarjeta débito
+2026-02-18,Ara Tumaco,Tumaco,CLI0215,Arroz Diana 1kg,Granos,1,4622,4622,Efectivo
+2026-02-18,D1 El Bagre,El Bagre,CLI0235,Gaseosa Postobón 1.5L,Bebidas,3,5499,16497,Bancolombia QR
+2026-02-18,D1 El Bagre,El Bagre,CLI0294,Detergente Fab 1kg,Aseo,2,11464,22928,Efectivo
+2026-02-18,D1 Moniquirá,Moniquirá,CLI0136,Harina PAN 1kg,Granos,2,5215,10430,Nequi
+2026-02-18,Ara San Gil,San Gil,CLI0140,Jabón Rey 300g,Aseo,2,3148,6296,Nequi
+2026-02-18,Ara Tumaco,Tumaco,CLI0152,Harina PAN 1kg,Granos,2,5272,10544,Efectivo
+2026-02-18,Ara Tumaco,Tumaco,CLI0161,Atún Van Camps,Enlatados,1,6838,6838,Daviplata
+2026-02-18,Ara Tumaco,Tumaco,CLI0092,Café Sello Rojo 250g,Bebidas,1,11842,11842,Tarjeta débito
+2026-02-19,D1 Moniquirá,Moniquirá,CLI0185,Azúcar Manuelita 1kg,Endulzantes,1,4532,4532,Efectivo
+2026-02-19,Ara Tumaco,Tumaco,CLI0172,Café Sello Rojo 250g,Bebidas,1,11660,11660,Nequi
+2026-02-19,Ara Tumaco,Tumaco,CLI0053,Lentejas 500g,Granos,1,6349,6349,Nequi
+2026-02-19,D1 El Bagre,El Bagre,CLI0294,Frijol Rojo 500g,Granos,2,8020,16040,Bancolombia QR
+2026-02-19,D1 Moniquirá,Moniquirá,CLI0122,Papel higiénico Familia x4,Aseo,2,9695,19390,Nequi
+2026-02-19,Ara San Gil,San Gil,CLI0135,Azúcar Manuelita 1kg,Endulzantes,1,4711,4711,Efectivo
+2026-02-19,Ara San Gil,San Gil,CLI0145,Pan tajado Bimbo,Panadería,3,6997,20991,Efectivo
+2026-02-19,D1 Acacías,Acacías,CLI0287,Crema dental Colgate,Aseo,3,6504,19512,Daviplata
+2026-02-19,D1 Acacías,Acacías,CLI0165,Aceite Girasol 1L,Aceites,3,8556,25668,Bancolombia QR
+2026-02-19,D1 El Bagre,El Bagre,CLI0147,Leche Alquería 1L,Lácteos,1,3773,3773,Efectivo
+2026-02-19,Ara San Gil,San Gil,CLI0279,Frijol Rojo 500g,Granos,4,7721,30884,Nequi
+2026-02-19,Ara Tumaco,Tumaco,CLI0030,Detergente Fab 1kg,Aseo,1,11343,11343,Bancolombia QR
+2026-02-20,Ara Tumaco,Tumaco,CLI0206,Pan tajado Bimbo,Panadería,1,6989,6989,Efectivo
+2026-02-20,D1 Acacías,Acacías,CLI0116,Azúcar Manuelita 1kg,Endulzantes,2,4728,9456,Efectivo
+2026-02-20,D1 Moniquirá,Moniquirá,CLI0093,Leche Alquería 1L,Lácteos,1,3901,3901,Bancolombia QR
+2026-02-20,Ara San Gil,San Gil,CLI0184,Yogurt Alpina 1L,Lácteos,1,7171,7171,Nequi
+2026-02-20,D1 El Bagre,El Bagre,CLI0020,Sardinas Van Camps,Enlatados,2,5149,10298,Tarjeta débito
+2026-02-20,D1 Moniquirá,Moniquirá,CLI0263,Crema dental Colgate,Aseo,1,6517,6517,Efectivo
+2026-02-20,D1 Acacías,Acacías,CLI0200,Crema dental Colgate,Aseo,1,6422,6422,Tarjeta débito
+2026-02-20,Ara San Gil,San Gil,CLI0155,Panela Cuadrada 500g,Endulzantes,4,4139,16556,Efectivo
+2026-02-20,D1 Acacías,Acacías,CLI0196,Yogurt Alpina 1L,Lácteos,1,7225,7225,Tarjeta débito
+2026-02-21,Ara Tumaco,Tumaco,CLI0289,Panela Cuadrada 500g,Endulzantes,2,4136,8272,Efectivo
+2026-02-21,Ara Tumaco,Tumaco,CLI0042,Leche Alquería 1L,Lácteos,5,3817,19085,Efectivo
+2026-02-21,D1 Moniquirá,Moniquirá,CLI0036,Pasta Doria 500g,Granos,1,3901,3901,Efectivo
+2026-02-21,D1 Moniquirá,Moniquirá,CLI0257,Azúcar Manuelita 1kg,Endulzantes,2,4619,9238,Nequi
+2026-02-21,D1 El Bagre,El Bagre,CLI0092,Café Sello Rojo 250g,Bebidas,1,11810,11810,Bancolombia QR
+2026-02-21,D1 El Bagre,El Bagre,CLI0250,Jabón Rey 300g,Aseo,4,3247,12988,Nequi
+2026-02-21,D1 Moniquirá,Moniquirá,CLI0261,Jabón Rey 300g,Aseo,6,3274,19644,Efectivo
+2026-02-21,Ara Tumaco,Tumaco,CLI0280,Huevos AA x12,Proteínas,5,12842,64210,Efectivo
+2026-02-21,Ara San Gil,San Gil,CLI0063,Azúcar Manuelita 1kg,Endulzantes,1,4626,4626,Efectivo
+2026-02-22,D1 Acacías,Acacías,CLI0167,Arroz Diana 1kg,Granos,2,4430,8860,Nequi
+2026-02-22,Ara Tumaco,Tumaco,CLI0296,Pasta Doria 500g,Granos,1,3890,3890,Tarjeta débito
+2026-02-22,D1 El Bagre,El Bagre,CLI0130,Yogurt Alpina 1L,Lácteos,1,7229,7229,Nequi
+2026-02-22,Ara Tumaco,Tumaco,CLI0061,Lentejas 500g,Granos,1,6271,6271,Efectivo
+2026-02-22,D1 Acacías,Acacías,CLI0128,Harina PAN 1kg,Granos,1,5287,5287,Bancolombia QR
+2026-02-22,D1 Moniquirá,Moniquirá,CLI0161,Lentejas 500g,Granos,3,6199,18597,Efectivo
+2026-02-22,D1 Acacías,Acacías,CLI0202,Jabón Rey 300g,Aseo,1,3233,3233,Bancolombia QR
+2026-02-22,D1 Moniquirá,Moniquirá,CLI0275,Leche Alquería 1L,Lácteos,2,3753,7506,Efectivo
+2026-02-22,D1 El Bagre,El Bagre,CLI0091,Huevos AA x12,Proteínas,1,12828,12828,Efectivo
+2026-02-22,D1 Acacías,Acacías,CLI0104,Café Sello Rojo 250g,Bebidas,3,11471,34413,Efectivo
+2026-02-22,D1 Moniquirá,Moniquirá,CLI0090,Jabón Rey 300g,Aseo,5,3145,15725,Tarjeta débito
+2026-02-23,Ara San Gil,San Gil,CLI0149,Aceite Girasol 1L,Aceites,1,8753,8753,Nequi
+2026-02-23,Ara San Gil,San Gil,CLI0103,Yogurt Alpina 1L,Lácteos,2,7222,14444,Tarjeta débito
+2026-02-23,Ara Tumaco,Tumaco,CLI0295,Sardinas Van Camps,Enlatados,1,5239,5239,Tarjeta débito
+2026-02-23,Ara Tumaco,Tumaco,CLI0098,Pasta Doria 500g,Granos,2,3965,7930,Bancolombia QR
+2026-02-23,Ara San Gil,San Gil,CLI0247,Atún Van Camps,Enlatados,1,6936,6936,Efectivo
+2026-02-23,D1 Acacías,Acacías,CLI0055,Pan tajado Bimbo,Panadería,1,7009,7009,Efectivo
+2026-02-23,Ara San Gil,San Gil,CLI0082,Leche Alquería 1L,Lácteos,3,3749,11247,Bancolombia QR
+2026-02-23,Ara San Gil,San Gil,CLI0269,Sardinas Van Camps,Enlatados,1,5150,5150,Efectivo
+2026-02-23,D1 El Bagre,El Bagre,CLI0209,Huevos AA x12,Proteínas,2,12803,25606,Tarjeta débito
+2026-02-23,D1 Moniquirá,Moniquirá,CLI0156,Crema dental Colgate,Aseo,1,6463,6463,Bancolombia QR
+2026-02-23,Ara Tumaco,Tumaco,CLI0261,Gaseosa Postobón 1.5L,Bebidas,2,5357,10714,Efectivo
+2026-02-23,D1 Moniquirá,Moniquirá,CLI0038,Yogurt Alpina 1L,Lácteos,3,7301,21903,Bancolombia QR
+2026-02-24,D1 Acacías,Acacías,CLI0073,Yogurt Alpina 1L,Lácteos,1,7136,7136,Efectivo
+2026-02-24,Ara San Gil,San Gil,CLI0286,Harina PAN 1kg,Granos,2,5305,10610,Nequi
+2026-02-24,D1 El Bagre,El Bagre,CLI0105,Azúcar Manuelita 1kg,Endulzantes,6,4648,27888,Efectivo
+2026-02-24,D1 Moniquirá,Moniquirá,CLI0251,Panela Cuadrada 500g,Endulzantes,1,4121,4121,Tarjeta débito
+2026-02-24,Ara San Gil,San Gil,CLI0089,Gaseosa Postobón 1.5L,Bebidas,2,5463,10926,Nequi
+2026-02-24,D1 El Bagre,El Bagre,CLI0072,Café Sello Rojo 250g,Bebidas,2,11319,22638,Efectivo
+2026-02-24,D1 Acacías,Acacías,CLI0044,Detergente Fab 1kg,Aseo,2,11173,22346,Efectivo
+2026-02-24,D1 Moniquirá,Moniquirá,CLI0242,Panela Cuadrada 500g,Endulzantes,1,4128,4128,Tarjeta débito
+2026-02-25,D1 El Bagre,El Bagre,CLI0023,Pan tajado Bimbo,Panadería,4,6801,27204,Efectivo
+2026-02-25,Ara Tumaco,Tumaco,CLI0005,Atún Van Camps,Enlatados,5,6713,33565,Efectivo
+2026-02-25,D1 El Bagre,El Bagre,CLI0110,Detergente Fab 1kg,Aseo,2,11342,22684,Efectivo
+2026-02-25,Ara San Gil,San Gil,CLI0182,Huevos AA x12,Proteínas,3,12487,37461,Nequi
+2026-02-25,Ara San Gil,San Gil,CLI0088,Papel higiénico Familia x4,Aseo,2,9864,19728,Daviplata
+2026-02-25,D1 Acacías,Acacías,CLI0101,Pan tajado Bimbo,Panadería,2,7081,14162,Daviplata
+2026-02-25,Ara San Gil,San Gil,CLI0257,Lentejas 500g,Granos,3,6077,18231,Daviplata
+2026-02-25,Ara San Gil,San Gil,CLI0106,Detergente Fab 1kg,Aseo,1,11474,11474,Efectivo
+2026-02-25,D1 El Bagre,El Bagre,CLI0143,Jabón Rey 300g,Aseo,1,3187,3187,Bancolombia QR
+2026-02-26,D1 El Bagre,El Bagre,CLI0094,Jabón Rey 300g,Aseo,1,3276,3276,Tarjeta débito
+2026-02-26,D1 Acacías,Acacías,CLI0044,Papel higiénico Familia x4,Aseo,1,9701,9701,Daviplata
+2026-02-26,D1 Acacías,Acacías,CLI0146,Frijol Rojo 500g,Granos,3,7786,23358,Bancolombia QR
+2026-02-26,D1 Acacías,Acacías,CLI0252,Gaseosa Postobón 1.5L,Bebidas,1,5556,5556,Efectivo
+2026-02-26,Ara Tumaco,Tumaco,CLI0266,Café Sello Rojo 250g,Bebidas,2,11829,23658,Nequi
+2026-02-26,Ara Tumaco,Tumaco,CLI0113,Pasta Doria 500g,Granos,1,3982,3982,Efectivo
+2026-02-26,D1 El Bagre,El Bagre,CLI0048,Leche Alquería 1L,Lácteos,6,3733,22398,Tarjeta débito
+2026-02-26,D1 Acacías,Acacías,CLI0257,Lentejas 500g,Granos,2,6289,12578,Bancolombia QR
+2026-02-26,D1 Acacías,Acacías,CLI0287,Jabón Rey 300g,Aseo,1,3159,3159,Efectivo
+2026-02-26,Ara Tumaco,Tumaco,CLI0050,Jabón Rey 300g,Aseo,1,3172,3172,Efectivo
+2026-02-27,D1 Moniquirá,Moniquirá,CLI0251,Atún Van Camps,Enlatados,1,6922,6922,Daviplata
+2026-02-27,Ara Tumaco,Tumaco,CLI0094,Pan tajado Bimbo,Panadería,4,6880,27520,Daviplata
+2026-02-27,D1 Moniquirá,Moniquirá,CLI0132,Jabón Rey 300g,Aseo,2,3193,6386,Bancolombia QR
+2026-02-27,Ara San Gil,San Gil,CLI0039,Frijol Rojo 500g,Granos,2,7715,15430,Tarjeta débito
+2026-02-27,D1 Moniquirá,Moniquirá,CLI0198,Arroz Diana 1kg,Granos,1,4503,4503,Efectivo
+2026-02-27,D1 Moniquirá,Moniquirá,CLI0270,Panela Cuadrada 500g,Endulzantes,2,4084,8168,Efectivo
+2026-02-27,Ara Tumaco,Tumaco,CLI0129,Harina PAN 1kg,Granos,1,5143,5143,Daviplata
+2026-02-27,D1 El Bagre,El Bagre,CLI0281,Azúcar Manuelita 1kg,Endulzantes,2,4525,9050,Efectivo
+2026-02-27,D1 Acacías,Acacías,CLI0010,Gaseosa Postobón 1.5L,Bebidas,1,5412,5412,Nequi
+2026-02-27,Ara San Gil,San Gil,CLI0142,Gaseosa Postobón 1.5L,Bebidas,3,5413,16239,Tarjeta débito
+2026-02-27,Ara San Gil,San Gil,CLI0100,Yogurt Alpina 1L,Lácteos,6,7142,42852,Daviplata
+2026-02-27,D1 Moniquirá,Moniquirá,CLI0023,Pan tajado Bimbo,Panadería,2,6966,13932,Efectivo
+2026-02-27,D1 El Bagre,El Bagre,CLI0033,Frijol Rojo 500g,Granos,3,7795,23385,Efectivo
+2026-02-27,D1 El Bagre,El Bagre,CLI0032,Atún Van Camps,Enlatados,2,6773,13546,Efectivo
+2026-02-27,D1 Acacías,Acacías,CLI0021,Café Sello Rojo 250g,Bebidas,1,11834,11834,Nequi
+2026-02-27,Ara Tumaco,Tumaco,CLI0272,Sardinas Van Camps,Enlatados,1,5241,5241,Nequi
+2026-02-27,Ara Tumaco,Tumaco,CLI0209,Papel higiénico Familia x4,Aseo,3,9644,28932,Nequi
+2026-02-27,Ara San Gil,San Gil,CLI0254,Lentejas 500g,Granos,2,6252,12504,Efectivo
+2026-02-27,D1 Acacías,Acacías,CLI0150,Leche Alquería 1L,Lácteos,1,3868,3868,Efectivo
+2026-02-28,Ara Tumaco,Tumaco,CLI0190,Huevos AA x12,Proteínas,1,12796,12796,Daviplata
+2026-02-28,D1 Acacías,Acacías,CLI0195,Huevos AA x12,Proteínas,5,12440,62200,Efectivo
+2026-02-28,D1 Moniquirá,Moniquirá,CLI0099,Crema dental Colgate,Aseo,4,6636,26544,Efectivo
+2026-02-28,D1 El Bagre,El Bagre,CLI0240,Pan tajado Bimbo,Panadería,5,6932,34660,Tarjeta débito
+2026-02-28,D1 Moniquirá,Moniquirá,CLI0052,Panela Cuadrada 500g,Endulzantes,2,4019,8038,Nequi
+2026-02-28,Ara San Gil,San Gil,CLI0158,Pan tajado Bimbo,Panadería,2,6905,13810,Nequi
+2026-02-28,D1 Acacías,Acacías,CLI0039,Sardinas Van Camps,Enlatados,1,5022,5022,Tarjeta débito
+2026-02-28,D1 Moniquirá,Moniquirá,CLI0211,Atún Van Camps,Enlatados,1,6997,6997,Efectivo
+2026-02-28,D1 El Bagre,El Bagre,CLI0186,Leche Alquería 1L,Lácteos,1,3908,3908,Nequi
+2026-02-28,D1 El Bagre,El Bagre,CLI0059,Harina PAN 1kg,Granos,1,5313,5313,Tarjeta débito
+2026-02-28,D1 Acacías,Acacías,CLI0160,Leche Alquería 1L,Lácteos,5,3879,19395,Nequi
+2026-02-28,D1 Acacías,Acacías,CLI0084,Jabón Rey 300g,Aseo,2,3187,6374,Daviplata
+2026-03-01,D1 Acacías,Acacías,CLI0189,Azúcar Manuelita 1kg,Endulzantes,5,4636,23180,Efectivo
+2026-03-01,D1 Acacías,Acacías,CLI0140,Huevos AA x12,Proteínas,3,12561,37683,Nequi
+2026-03-01,D1 El Bagre,El Bagre,CLI0298,Panela Cuadrada 500g,Endulzantes,1,4077,4077,Efectivo
+2026-03-01,D1 Moniquirá,Moniquirá,CLI0262,Pan tajado Bimbo,Panadería,1,7046,7046,Efectivo
+2026-03-01,Ara Tumaco,Tumaco,CLI0280,Panela Cuadrada 500g,Endulzantes,1,4166,4166,Daviplata
+2026-03-01,Ara Tumaco,Tumaco,CLI0162,Aceite Girasol 1L,Aceites,1,8684,8684,Daviplata
+2026-03-01,D1 Moniquirá,Moniquirá,CLI0059,Azúcar Manuelita 1kg,Endulzantes,2,4546,9092,Daviplata
+2026-03-02,Ara San Gil,San Gil,CLI0172,Jabón Rey 300g,Aseo,2,3252,6504,Tarjeta débito
+2026-03-02,D1 Moniquirá,Moniquirá,CLI0279,Aceite Girasol 1L,Aceites,2,8722,17444,Efectivo
+2026-03-02,Ara San Gil,San Gil,CLI0214,Atún Van Camps,Enlatados,4,6852,27408,Efectivo
+2026-03-02,D1 Acacías,Acacías,CLI0176,Yogurt Alpina 1L,Lácteos,1,7343,7343,Efectivo
+2026-03-02,Ara Tumaco,Tumaco,CLI0077,Detergente Fab 1kg,Aseo,1,10978,10978,Efectivo
+2026-03-02,Ara San Gil,San Gil,CLI0030,Papel higiénico Familia x4,Aseo,3,9751,29253,Tarjeta débito
+2026-03-02,D1 El Bagre,El Bagre,CLI0034,Yogurt Alpina 1L,Lácteos,2,7379,14758,Efectivo
+2026-03-02,D1 El Bagre,El Bagre,CLI0125,Arroz Diana 1kg,Granos,1,4435,4435,Efectivo
+2026-03-02,D1 El Bagre,El Bagre,CLI0197,Panela Cuadrada 500g,Endulzantes,4,4111,16444,Nequi
+2026-03-02,D1 El Bagre,El Bagre,CLI0020,Frijol Rojo 500g,Granos,1,7678,7678,Efectivo
+2026-03-02,Ara San Gil,San Gil,CLI0157,Harina PAN 1kg,Granos,1,5252,5252,Efectivo
+2026-03-02,Ara Tumaco,Tumaco,CLI0038,Crema dental Colgate,Aseo,2,6628,13256,Efectivo
+2026-03-03,Ara Tumaco,Tumaco,CLI0277,Pasta Doria 500g,Granos,3,3986,11958,Daviplata
+2026-03-03,Ara San Gil,San Gil,CLI0049,Gaseosa Postobón 1.5L,Bebidas,2,5514,11028,Nequi
+2026-03-03,D1 El Bagre,El Bagre,CLI0134,Papel higiénico Familia x4,Aseo,1,9998,9998,Efectivo
+2026-03-03,D1 Acacías,Acacías,CLI0113,Huevos AA x12,Proteínas,1,12673,12673,Efectivo
+2026-03-03,Ara Tumaco,Tumaco,CLI0161,Leche Alquería 1L,Lácteos,1,3892,3892,Efectivo
+2026-03-03,Ara San Gil,San Gil,CLI0046,Crema dental Colgate,Aseo,2,6474,12948,Tarjeta débito
+2026-03-03,D1 Moniquirá,Moniquirá,CLI0137,Papel higiénico Familia x4,Aseo,1,9607,9607,Efectivo
+2026-03-03,D1 Moniquirá,Moniquirá,CLI0295,Detergente Fab 1kg,Aseo,4,11152,44608,Tarjeta débito
+2026-03-03,D1 El Bagre,El Bagre,CLI0295,Crema dental Colgate,Aseo,4,6508,26032,Efectivo
+2026-03-03,D1 Acacías,Acacías,CLI0134,Café Sello Rojo 250g,Bebidas,2,11838,23676,Tarjeta débito
+2026-03-04,Ara Tumaco,Tumaco,CLI0075,Panela Cuadrada 500g,Endulzantes,1,4096,4096,Nequi
+2026-03-04,D1 Acacías,Acacías,CLI0050,Crema dental Colgate,Aseo,1,6661,6661,Nequi
+2026-03-04,D1 El Bagre,El Bagre,CLI0160,Azúcar Manuelita 1kg,Endulzantes,2,4696,9392,Efectivo
+2026-03-04,D1 Moniquirá,Moniquirá,CLI0282,Papel higiénico Familia x4,Aseo,1,9766,9766,Nequi
+2026-03-04,D1 Moniquirá,Moniquirá,CLI0009,Aceite Girasol 1L,Aceites,2,8349,16698,Tarjeta débito
+2026-03-04,D1 Acacías,Acacías,CLI0228,Sardinas Van Camps,Enlatados,1,5149,5149,Efectivo
+2026-03-04,Ara San Gil,San Gil,CLI0035,Arroz Diana 1kg,Granos,1,4436,4436,Bancolombia QR
+2026-03-04,D1 El Bagre,El Bagre,CLI0068,Pan tajado Bimbo,Panadería,1,7052,7052,Efectivo
+2026-03-04,D1 Moniquirá,Moniquirá,CLI0036,Azúcar Manuelita 1kg,Endulzantes,2,4537,9074,Efectivo
+2026-03-05,Ara San Gil,San Gil,CLI0146,Harina PAN 1kg,Granos,1,5270,5270,Nequi
+2026-03-05,Ara San Gil,San Gil,CLI0061,Detergente Fab 1kg,Aseo,1,11106,11106,Efectivo
+2026-03-05,D1 El Bagre,El Bagre,CLI0206,Detergente Fab 1kg,Aseo,3,11099,33297,Efectivo
+2026-03-05,D1 Moniquirá,Moniquirá,CLI0205,Sardinas Van Camps,Enlatados,3,5149,15447,Tarjeta débito
+2026-03-05,D1 El Bagre,El Bagre,CLI0208,Crema dental Colgate,Aseo,1,6578,6578,Efectivo
+2026-03-05,Ara San Gil,San Gil,CLI0104,Detergente Fab 1kg,Aseo,1,11087,11087,Nequi
+2026-03-05,D1 Acacías,Acacías,CLI0217,Aceite Girasol 1L,Aceites,1,8695,8695,Efectivo
+2026-03-05,D1 Moniquirá,Moniquirá,CLI0290,Café Sello Rojo 250g,Bebidas,1,11746,11746,Nequi
+2026-03-05,D1 Acacías,Acacías,CLI0096,Pasta Doria 500g,Granos,1,3955,3955,Efectivo
+2026-03-05,Ara Tumaco,Tumaco,CLI0055,Papel higiénico Familia x4,Aseo,2,9676,19352,Tarjeta débito
+2026-03-05,D1 El Bagre,El Bagre,CLI0202,Lentejas 500g,Granos,1,6230,6230,Efectivo
+2026-03-05,D1 Acacías,Acacías,CLI0226,Huevos AA x12,Proteínas,2,12563,25126,Tarjeta débito
+2026-03-06,D1 El Bagre,El Bagre,CLI0299,Café Sello Rojo 250g,Bebidas,3,11678,35034,Nequi
+2026-03-06,D1 Moniquirá,Moniquirá,CLI0020,Frijol Rojo 500g,Granos,2,8005,16010,Efectivo
+2026-03-06,D1 Moniquirá,Moniquirá,CLI0050,Harina PAN 1kg,Granos,4,5314,21256,Efectivo
+2026-03-06,D1 Acacías,Acacías,CLI0001,Panela Cuadrada 500g,Endulzantes,1,4116,4116,Nequi
+2026-03-06,D1 Moniquirá,Moniquirá,CLI0294,Crema dental Colgate,Aseo,1,6524,6524,Bancolombia QR
+2026-03-06,D1 Moniquirá,Moniquirá,CLI0275,Pan tajado Bimbo,Panadería,1,7026,7026,Efectivo
+2026-03-06,Ara Tumaco,Tumaco,CLI0141,Frijol Rojo 500g,Granos,5,8026,40130,Daviplata
+2026-03-06,D1 Moniquirá,Moniquirá,CLI0062,Pasta Doria 500g,Granos,3,3989,11967,Nequi
+2026-03-06,D1 El Bagre,El Bagre,CLI0036,Harina PAN 1kg,Granos,2,5110,10220,Tarjeta débito
+2026-03-06,Ara San Gil,San Gil,CLI0227,Sardinas Van Camps,Enlatados,1,5134,5134,Tarjeta débito
+2026-03-06,Ara Tumaco,Tumaco,CLI0089,Huevos AA x12,Proteínas,2,12737,25474,Nequi
+2026-03-06,D1 Moniquirá,Moniquirá,CLI0016,Pasta Doria 500g,Granos,1,3874,3874,Nequi
+2026-03-06,D1 El Bagre,El Bagre,CLI0009,Yogurt Alpina 1L,Lácteos,2,7232,14464,Nequi
+2026-03-06,D1 El Bagre,El Bagre,CLI0215,Arroz Diana 1kg,Granos,3,4536,13608,Daviplata
+2026-03-06,Ara Tumaco,Tumaco,CLI0254,Papel higiénico Familia x4,Aseo,1,9709,9709,Efectivo
+2026-03-06,D1 Moniquirá,Moniquirá,CLI0204,Aceite Girasol 1L,Aceites,1,8371,8371,Efectivo
+2026-03-07,D1 El Bagre,El Bagre,CLI0183,Sardinas Van Camps,Enlatados,1,5234,5234,Efectivo
+2026-03-07,Ara Tumaco,Tumaco,CLI0147,Yogurt Alpina 1L,Lácteos,1,7226,7226,Nequi
+2026-03-07,D1 El Bagre,El Bagre,CLI0028,Atún Van Camps,Enlatados,2,6886,13772,Efectivo
+2026-03-07,D1 Acacías,Acacías,CLI0256,Yogurt Alpina 1L,Lácteos,1,7222,7222,Nequi
+2026-03-07,D1 El Bagre,El Bagre,CLI0172,Harina PAN 1kg,Granos,1,5194,5194,Daviplata
+2026-03-07,Ara Tumaco,Tumaco,CLI0172,Harina PAN 1kg,Granos,1,5267,5267,Nequi
+2026-03-07,Ara Tumaco,Tumaco,CLI0029,Atún Van Camps,Enlatados,2,6830,13660,Nequi
+2026-03-07,D1 Acacías,Acacías,CLI0146,Atún Van Camps,Enlatados,2,6848,13696,Efectivo
+2026-03-08,Ara Tumaco,Tumaco,CLI0220,Lentejas 500g,Granos,1,6357,6357,Nequi
+2026-03-08,D1 Moniquirá,Moniquirá,CLI0084,Azúcar Manuelita 1kg,Endulzantes,1,4687,4687,Bancolombia QR
+2026-03-08,Ara Tumaco,Tumaco,CLI0140,Papel higiénico Familia x4,Aseo,1,9738,9738,Efectivo
+2026-03-08,D1 Acacías,Acacías,CLI0126,Lentejas 500g,Granos,4,6217,24868,Tarjeta débito
+2026-03-08,D1 El Bagre,El Bagre,CLI0026,Pasta Doria 500g,Granos,1,4013,4013,Efectivo
+2026-03-08,D1 Acacías,Acacías,CLI0243,Crema dental Colgate,Aseo,2,6505,13010,Bancolombia QR
+2026-03-08,D1 El Bagre,El Bagre,CLI0178,Detergente Fab 1kg,Aseo,2,11029,22058,Efectivo
+2026-03-08,D1 Moniquirá,Moniquirá,CLI0194,Jabón Rey 300g,Aseo,2,3228,6456,Efectivo
+2026-03-08,Ara San Gil,San Gil,CLI0268,Atún Van Camps,Enlatados,2,6910,13820,Daviplata
+2026-03-09,D1 Moniquirá,Moniquirá,CLI0126,Lentejas 500g,Granos,2,6236,12472,Nequi
+2026-03-09,D1 Acacías,Acacías,CLI0292,Azúcar Manuelita 1kg,Endulzantes,1,4722,4722,Tarjeta débito
+2026-03-09,D1 Moniquirá,Moniquirá,CLI0276,Frijol Rojo 500g,Granos,1,7803,7803,Efectivo
+2026-03-09,D1 Acacías,Acacías,CLI0212,Panela Cuadrada 500g,Endulzantes,2,4211,8422,Daviplata
+2026-03-09,Ara San Gil,San Gil,CLI0177,Arroz Diana 1kg,Granos,2,4562,9124,Efectivo
+2026-03-09,D1 Moniquirá,Moniquirá,CLI0103,Frijol Rojo 500g,Granos,4,7665,30660,Efectivo
+2026-03-09,Ara San Gil,San Gil,CLI0137,Papel higiénico Familia x4,Aseo,2,9698,19396,Tarjeta débito
+2026-03-09,Ara Tumaco,Tumaco,CLI0038,Frijol Rojo 500g,Granos,1,7965,7965,Bancolombia QR
+2026-03-09,D1 Acacías,Acacías,CLI0278,Crema dental Colgate,Aseo,1,6508,6508,Bancolombia QR
+2026-03-09,D1 Acacías,Acacías,CLI0018,Lentejas 500g,Granos,3,6184,18552,Efectivo
+2026-03-09,Ara San Gil,San Gil,CLI0213,Sardinas Van Camps,Enlatados,1,5157,5157,Daviplata
+2026-03-09,D1 Moniquirá,Moniquirá,CLI0260,Panela Cuadrada 500g,Endulzantes,2,4213,8426,Daviplata
+2026-03-09,D1 El Bagre,El Bagre,CLI0076,Atún Van Camps,Enlatados,1,6972,6972,Daviplata
+2026-03-09,D1 El Bagre,El Bagre,CLI0103,Frijol Rojo 500g,Granos,5,8020,40100,Daviplata
+2026-03-10,D1 Acacías,Acacías,CLI0038,Detergente Fab 1kg,Aseo,3,11011,33033,Efectivo
+2026-03-10,D1 El Bagre,El Bagre,CLI0177,Panela Cuadrada 500g,Endulzantes,3,4080,12240,Tarjeta débito
+2026-03-10,Ara San Gil,San Gil,CLI0286,Harina PAN 1kg,Granos,1,5216,5216,Bancolombia QR
+2026-03-10,D1 El Bagre,El Bagre,CLI0011,Aceite Girasol 1L,Aceites,1,8582,8582,Efectivo
+2026-03-10,D1 Acacías,Acacías,CLI0170,Gaseosa Postobón 1.5L,Bebidas,5,5414,27070,Nequi
+2026-03-10,D1 El Bagre,El Bagre,CLI0105,Huevos AA x12,Proteínas,1,12423,12423,Nequi
+2026-03-10,D1 El Bagre,El Bagre,CLI0249,Detergente Fab 1kg,Aseo,2,11478,22956,Efectivo
+2026-03-10,D1 Acacías,Acacías,CLI0244,Leche Alquería 1L,Lácteos,5,3899,19495,Tarjeta débito
+2026-03-10,D1 Moniquirá,Moniquirá,CLI0047,Café Sello Rojo 250g,Bebidas,1,11662,11662,Nequi
+2026-03-11,Ara San Gil,San Gil,CLI0178,Huevos AA x12,Proteínas,1,12253,12253,Efectivo
+2026-03-11,Ara Tumaco,Tumaco,CLI0240,Atún Van Camps,Enlatados,2,6856,13712,Efectivo
+2026-03-11,D1 Moniquirá,Moniquirá,CLI0095,Lentejas 500g,Granos,2,6076,12152,Efectivo
+2026-03-11,D1 Moniquirá,Moniquirá,CLI0009,Gaseosa Postobón 1.5L,Bebidas,4,5436,21744,Efectivo
+2026-03-11,Ara Tumaco,Tumaco,CLI0166,Lentejas 500g,Granos,1,6100,6100,Efectivo
+2026-03-11,D1 Acacías,Acacías,CLI0117,Detergente Fab 1kg,Aseo,2,11014,22028,Bancolombia QR
+2026-03-11,D1 Acacías,Acacías,CLI0158,Azúcar Manuelita 1kg,Endulzantes,1,4641,4641,Efectivo
+2026-03-11,D1 El Bagre,El Bagre,CLI0149,Gaseosa Postobón 1.5L,Bebidas,1,5468,5468,Efectivo
+2026-03-11,Ara Tumaco,Tumaco,CLI0031,Harina PAN 1kg,Granos,2,5334,10668,Nequi
+2026-03-11,D1 Acacías,Acacías,CLI0127,Lentejas 500g,Granos,6,6245,37470,Efectivo
+2026-03-11,D1 Moniquirá,Moniquirá,CLI0113,Harina PAN 1kg,Granos,1,5223,5223,Efectivo
+2026-03-12,D1 Acacías,Acacías,CLI0016,Café Sello Rojo 250g,Bebidas,2,11611,23222,Nequi
+2026-03-12,D1 Moniquirá,Moniquirá,CLI0061,Panela Cuadrada 500g,Endulzantes,2,4097,8194,Nequi
+2026-03-12,D1 El Bagre,El Bagre,CLI0188,Leche Alquería 1L,Lácteos,1,3832,3832,Nequi
+2026-03-12,D1 El Bagre,El Bagre,CLI0063,Pan tajado Bimbo,Panadería,3,6908,20724,Efectivo
+2026-03-12,D1 Acacías,Acacías,CLI0192,Pasta Doria 500g,Granos,1,3992,3992,Efectivo
+2026-03-12,D1 El Bagre,El Bagre,CLI0233,Azúcar Manuelita 1kg,Endulzantes,3,4605,13815,Efectivo
+2026-03-12,Ara Tumaco,Tumaco,CLI0234,Huevos AA x12,Proteínas,2,12855,25710,Efectivo
+2026-03-12,Ara Tumaco,Tumaco,CLI0147,Arroz Diana 1kg,Granos,3,4413,13239,Nequi
+2026-03-12,D1 Acacías,Acacías,CLI0054,Arroz Diana 1kg,Granos,2,4583,9166,Bancolombia QR
+2026-03-12,D1 El Bagre,El Bagre,CLI0072,Azúcar Manuelita 1kg,Endulzantes,1,4669,4669,Efectivo
+2026-03-12,Ara Tumaco,Tumaco,CLI0067,Jabón Rey 300g,Aseo,2,3149,6298,Daviplata
+2026-03-12,D1 Acacías,Acacías,CLI0227,Arroz Diana 1kg,Granos,1,4577,4577,Tarjeta débito
+2026-03-13,D1 Moniquirá,Moniquirá,CLI0045,Papel higiénico Familia x4,Aseo,4,9678,38712,Nequi
+2026-03-13,Ara San Gil,San Gil,CLI0048,Gaseosa Postobón 1.5L,Bebidas,2,5466,10932,Daviplata
+2026-03-13,Ara San Gil,San Gil,CLI0028,Gaseosa Postobón 1.5L,Bebidas,1,5369,5369,Tarjeta débito
+2026-03-13,D1 Acacías,Acacías,CLI0251,Pan tajado Bimbo,Panadería,1,7089,7089,Daviplata
+2026-03-13,D1 Acacías,Acacías,CLI0202,Aceite Girasol 1L,Aceites,2,8435,16870,Efectivo
+2026-03-13,D1 Acacías,Acacías,CLI0160,Panela Cuadrada 500g,Endulzantes,1,4085,4085,Efectivo
+2026-03-13,D1 El Bagre,El Bagre,CLI0182,Arroz Diana 1kg,Granos,2,4456,8912,Daviplata
+2026-03-13,Ara Tumaco,Tumaco,CLI0105,Frijol Rojo 500g,Granos,1,7861,7861,Efectivo
+2026-03-13,D1 El Bagre,El Bagre,CLI0257,Sardinas Van Camps,Enlatados,1,5054,5054,Nequi
+2026-03-13,D1 El Bagre,El Bagre,CLI0063,Papel higiénico Familia x4,Aseo,1,9650,9650,Daviplata
+2026-03-14,D1 Acacías,Acacías,CLI0074,Harina PAN 1kg,Granos,1,5337,5337,Bancolombia QR
+2026-03-14,D1 Moniquirá,Moniquirá,CLI0150,Aceite Girasol 1L,Aceites,2,8597,17194,Nequi
+2026-03-14,Ara Tumaco,Tumaco,CLI0073,Azúcar Manuelita 1kg,Endulzantes,2,4534,9068,Nequi
+2026-03-14,D1 Acacías,Acacías,CLI0291,Pan tajado Bimbo,Panadería,1,7079,7079,Tarjeta débito
+2026-03-14,Ara San Gil,San Gil,CLI0215,Harina PAN 1kg,Granos,1,5321,5321,Daviplata
+2026-03-14,D1 El Bagre,El Bagre,CLI0289,Sardinas Van Camps,Enlatados,5,5191,25955,Bancolombia QR
+2026-03-15,D1 Moniquirá,Moniquirá,CLI0164,Atún Van Camps,Enlatados,1,6773,6773,Efectivo
+2026-03-15,Ara Tumaco,Tumaco,CLI0208,Sardinas Van Camps,Enlatados,2,5101,10202,Efectivo
+2026-03-15,Ara San Gil,San Gil,CLI0228,Harina PAN 1kg,Granos,2,5114,10228,Efectivo
+2026-03-15,Ara Tumaco,Tumaco,CLI0268,Yogurt Alpina 1L,Lácteos,4,7158,28632,Tarjeta débito
+2026-03-15,D1 El Bagre,El Bagre,CLI0262,Yogurt Alpina 1L,Lácteos,3,7118,21354,Efectivo
+2026-03-15,D1 El Bagre,El Bagre,CLI0206,Gaseosa Postobón 1.5L,Bebidas,1,5302,5302,Efectivo
+2026-03-15,D1 El Bagre,El Bagre,CLI0230,Sardinas Van Camps,Enlatados,2,5170,10340,Efectivo
+2026-03-15,D1 Acacías,Acacías,CLI0135,Yogurt Alpina 1L,Lácteos,1,7123,7123,Nequi
+2026-03-15,Ara San Gil,San Gil,CLI0041,Panela Cuadrada 500g,Endulzantes,1,4027,4027,Efectivo
+2026-03-15,D1 Moniquirá,Moniquirá,CLI0265,Leche Alquería 1L,Lácteos,5,3819,19095,Efectivo
+2026-03-15,D1 El Bagre,El Bagre,CLI0111,Papel higiénico Familia x4,Aseo,4,9646,38584,Nequi
+2026-03-15,D1 El Bagre,El Bagre,CLI0162,Leche Alquería 1L,Lácteos,1,3822,3822,Efectivo
+2026-03-15,Ara Tumaco,Tumaco,CLI0050,Papel higiénico Familia x4,Aseo,3,9988,29964,Efectivo
+2026-03-15,Ara San Gil,San Gil,CLI0017,Aceite Girasol 1L,Aceites,1,8553,8553,Bancolombia QR
+2026-03-15,Ara San Gil,San Gil,CLI0264,Panela Cuadrada 500g,Endulzantes,1,4145,4145,Bancolombia QR
+2026-03-15,D1 Acacías,Acacías,CLI0259,Frijol Rojo 500g,Granos,1,8026,8026,Nequi
+2026-03-16,D1 Acacías,Acacías,CLI0084,Huevos AA x12,Proteínas,4,12449,49796,Efectivo
+2026-03-16,D1 Acacías,Acacías,CLI0135,Café Sello Rojo 250g,Bebidas,4,11477,45908,Efectivo
+2026-03-16,D1 El Bagre,El Bagre,CLI0196,Panela Cuadrada 500g,Endulzantes,1,4114,4114,Efectivo
+2026-03-16,D1 Moniquirá,Moniquirá,CLI0161,Aceite Girasol 1L,Aceites,1,8376,8376,Daviplata
+2026-03-16,Ara Tumaco,Tumaco,CLI0279,Yogurt Alpina 1L,Lácteos,5,7238,36190,Nequi
+2026-03-16,Ara Tumaco,Tumaco,CLI0261,Sardinas Van Camps,Enlatados,1,5099,5099,Bancolombia QR
+2026-03-16,D1 El Bagre,El Bagre,CLI0134,Pasta Doria 500g,Granos,1,3971,3971,Efectivo
+2026-03-16,D1 Moniquirá,Moniquirá,CLI0090,Huevos AA x12,Proteínas,2,12277,24554,Tarjeta débito
+2026-03-16,D1 El Bagre,El Bagre,CLI0102,Jabón Rey 300g,Aseo,1,3282,3282,Bancolombia QR
+2026-03-17,D1 Acacías,Acacías,CLI0006,Gaseosa Postobón 1.5L,Bebidas,1,5324,5324,Efectivo
+2026-03-17,D1 Acacías,Acacías,CLI0266,Jabón Rey 300g,Aseo,3,3228,9684,Efectivo
+2026-03-17,D1 Acacías,Acacías,CLI0224,Café Sello Rojo 250g,Bebidas,1,11443,11443,Efectivo
+2026-03-17,D1 Acacías,Acacías,CLI0153,Azúcar Manuelita 1kg,Endulzantes,2,4588,9176,Efectivo
+2026-03-17,D1 El Bagre,El Bagre,CLI0134,Aceite Girasol 1L,Aceites,6,8514,51084,Efectivo
+2026-03-17,D1 El Bagre,El Bagre,CLI0008,Atún Van Camps,Enlatados,4,6826,27304,Efectivo
+2026-03-17,Ara Tumaco,Tumaco,CLI0127,Lentejas 500g,Granos,3,6162,18486,Daviplata
+2026-03-18,Ara Tumaco,Tumaco,CLI0296,Jabón Rey 300g,Aseo,3,3290,9870,Daviplata
+2026-03-18,D1 Acacías,Acacías,CLI0282,Detergente Fab 1kg,Aseo,1,11448,11448,Daviplata
+2026-03-18,D1 Moniquirá,Moniquirá,CLI0029,Aceite Girasol 1L,Aceites,2,8640,17280,Efectivo
+2026-03-18,D1 Moniquirá,Moniquirá,CLI0155,Leche Alquería 1L,Lácteos,1,3882,3882,Efectivo
+2026-03-18,D1 Moniquirá,Moniquirá,CLI0281,Lentejas 500g,Granos,3,6265,18795,Nequi
+2026-03-18,D1 Moniquirá,Moniquirá,CLI0114,Papel higiénico Familia x4,Aseo,1,9751,9751,Nequi
+2026-03-18,D1 Acacías,Acacías,CLI0290,Leche Alquería 1L,Lácteos,2,3740,7480,Efectivo
+2026-03-18,D1 El Bagre,El Bagre,CLI0150,Arroz Diana 1kg,Granos,2,4552,9104,Daviplata
+2026-03-18,D1 Acacías,Acacías,CLI0297,Papel higiénico Familia x4,Aseo,5,9801,49005,Nequi
+2026-03-18,D1 El Bagre,El Bagre,CLI0044,Arroz Diana 1kg,Granos,3,4607,13821,Tarjeta débito
+2026-03-18,D1 Acacías,Acacías,CLI0162,Detergente Fab 1kg,Aseo,2,11021,22042,Nequi
+2026-03-18,D1 Moniquirá,Moniquirá,CLI0244,Sardinas Van Camps,Enlatados,1,5120,5120,Efectivo
+2026-03-18,Ara Tumaco,Tumaco,CLI0136,Crema dental Colgate,Aseo,4,6544,26176,Efectivo
+2026-03-18,Ara San Gil,San Gil,CLI0155,Yogurt Alpina 1L,Lácteos,1,7172,7172,Tarjeta débito
+2026-03-18,Ara San Gil,San Gil,CLI0136,Sardinas Van Camps,Enlatados,1,5207,5207,Nequi
+2026-03-18,D1 Moniquirá,Moniquirá,CLI0158,Gaseosa Postobón 1.5L,Bebidas,5,5297,26485,Tarjeta débito
+2026-03-18,D1 Acacías,Acacías,CLI0284,Pasta Doria 500g,Granos,6,3896,23376,Nequi
+2026-03-18,D1 Acacías,Acacías,CLI0114,Pan tajado Bimbo,Panadería,4,6808,27232,Efectivo
+2026-03-19,D1 Acacías,Acacías,CLI0273,Harina PAN 1kg,Granos,2,5219,10438,Efectivo
+2026-03-19,D1 Moniquirá,Moniquirá,CLI0073,Detergente Fab 1kg,Aseo,2,11099,22198,Bancolombia QR
+2026-03-19,Ara Tumaco,Tumaco,CLI0227,Papel higiénico Familia x4,Aseo,2,9710,19420,Nequi
+2026-03-19,Ara Tumaco,Tumaco,CLI0267,Jabón Rey 300g,Aseo,3,3278,9834,Bancolombia QR
+2026-03-19,Ara Tumaco,Tumaco,CLI0113,Crema dental Colgate,Aseo,1,6622,6622,Tarjeta débito
+2026-03-19,D1 El Bagre,El Bagre,CLI0184,Detergente Fab 1kg,Aseo,1,11105,11105,Nequi
+2026-03-19,D1 Acacías,Acacías,CLI0041,Arroz Diana 1kg,Granos,1,4619,4619,Nequi
+2026-03-19,D1 Moniquirá,Moniquirá,CLI0295,Arroz Diana 1kg,Granos,6,4430,26580,Tarjeta débito
+2026-03-19,Ara San Gil,San Gil,CLI0090,Sardinas Van Camps,Enlatados,2,5186,10372,Efectivo
+2026-03-20,D1 El Bagre,El Bagre,CLI0295,Papel higiénico Familia x4,Aseo,1,9722,9722,Efectivo
+2026-03-20,D1 El Bagre,El Bagre,CLI0108,Crema dental Colgate,Aseo,4,6501,26004,Efectivo
+2026-03-20,D1 Moniquirá,Moniquirá,CLI0173,Harina PAN 1kg,Granos,2,5198,10396,Tarjeta débito
+2026-03-20,D1 El Bagre,El Bagre,CLI0079,Panela Cuadrada 500g,Endulzantes,1,4121,4121,Bancolombia QR
+2026-03-20,D1 El Bagre,El Bagre,CLI0060,Panela Cuadrada 500g,Endulzantes,1,4155,4155,Efectivo
+2026-03-20,D1 Moniquirá,Moniquirá,CLI0274,Crema dental Colgate,Aseo,1,6478,6478,Daviplata
+2026-03-20,Ara Tumaco,Tumaco,CLI0153,Atún Van Camps,Enlatados,1,6989,6989,Efectivo
+2026-03-20,D1 El Bagre,El Bagre,CLI0214,Yogurt Alpina 1L,Lácteos,3,7312,21936,Tarjeta débito
+2026-03-20,D1 Acacías,Acacías,CLI0045,Leche Alquería 1L,Lácteos,6,3832,22992,Nequi
+2026-03-20,D1 Acacías,Acacías,CLI0075,Harina PAN 1kg,Granos,2,5197,10394,Tarjeta débito
+2026-03-20,D1 El Bagre,El Bagre,CLI0062,Aceite Girasol 1L,Aceites,3,8461,25383,Daviplata
+2026-03-20,Ara San Gil,San Gil,CLI0290,Pan tajado Bimbo,Panadería,1,6810,6810,Nequi
+2026-03-20,D1 El Bagre,El Bagre,CLI0022,Pan tajado Bimbo,Panadería,2,6894,13788,Bancolombia QR
+2026-03-21,D1 Moniquirá,Moniquirá,CLI0255,Huevos AA x12,Proteínas,2,12633,25266,Daviplata
+2026-03-21,Ara San Gil,San Gil,CLI0101,Lentejas 500g,Granos,6,6190,37140,Bancolombia QR
+2026-03-21,D1 Acacías,Acacías,CLI0143,Crema dental Colgate,Aseo,1,6527,6527,Efectivo
+2026-03-21,Ara San Gil,San Gil,CLI0112,Papel higiénico Familia x4,Aseo,2,9665,19330,Nequi
+2026-03-22,Ara Tumaco,Tumaco,CLI0225,Aceite Girasol 1L,Aceites,2,8416,16832,Bancolombia QR
+2026-03-22,D1 Moniquirá,Moniquirá,CLI0272,Azúcar Manuelita 1kg,Endulzantes,2,4604,9208,Efectivo
+2026-03-22,Ara Tumaco,Tumaco,CLI0196,Yogurt Alpina 1L,Lácteos,6,7234,43404,Bancolombia QR
+2026-03-22,D1 Acacías,Acacías,CLI0068,Aceite Girasol 1L,Aceites,1,8461,8461,Nequi
+2026-03-22,D1 El Bagre,El Bagre,CLI0178,Frijol Rojo 500g,Granos,2,7848,15696,Efectivo
+2026-03-22,D1 Moniquirá,Moniquirá,CLI0089,Pasta Doria 500g,Granos,1,3901,3901,Efectivo
+2026-03-22,Ara Tumaco,Tumaco,CLI0171,Arroz Diana 1kg,Granos,1,4603,4603,Tarjeta débito
+2026-03-22,D1 Acacías,Acacías,CLI0264,Papel higiénico Familia x4,Aseo,1,9637,9637,Efectivo
+2026-03-22,Ara San Gil,San Gil,CLI0243,Jabón Rey 300g,Aseo,1,3144,3144,Efectivo
+2026-03-22,D1 Acacías,Acacías,CLI0291,Gaseosa Postobón 1.5L,Bebidas,1,5414,5414,Nequi
+2026-03-22,D1 Moniquirá,Moniquirá,CLI0031,Jabón Rey 300g,Aseo,1,3168,3168,Nequi
+2026-03-22,Ara San Gil,San Gil,CLI0039,Jabón Rey 300g,Aseo,1,3241,3241,Efectivo
+2026-03-23,D1 Acacías,Acacías,CLI0175,Panela Cuadrada 500g,Endulzantes,1,4170,4170,Efectivo
+2026-03-23,Ara Tumaco,Tumaco,CLI0248,Jabón Rey 300g,Aseo,1,3209,3209,Bancolombia QR
+2026-03-23,D1 Acacías,Acacías,CLI0053,Arroz Diana 1kg,Granos,1,4576,4576,Efectivo
+2026-03-23,D1 Moniquirá,Moniquirá,CLI0058,Atún Van Camps,Enlatados,1,6786,6786,Nequi
+2026-03-23,Ara San Gil,San Gil,CLI0071,Detergente Fab 1kg,Aseo,3,11116,33348,Daviplata
+2026-03-23,Ara Tumaco,Tumaco,CLI0183,Café Sello Rojo 250g,Bebidas,6,11370,68220,Nequi
+2026-03-23,Ara Tumaco,Tumaco,CLI0226,Leche Alquería 1L,Lácteos,2,3889,7778,Nequi
+2026-03-23,Ara San Gil,San Gil,CLI0275,Papel higiénico Familia x4,Aseo,1,9996,9996,Efectivo
+2026-03-23,D1 Acacías,Acacías,CLI0170,Harina PAN 1kg,Granos,4,5117,20468,Nequi
+2026-03-23,Ara Tumaco,Tumaco,CLI0135,Jabón Rey 300g,Aseo,1,3143,3143,Efectivo
+2026-03-23,D1 Moniquirá,Moniquirá,CLI0109,Panela Cuadrada 500g,Endulzantes,1,4181,4181,Bancolombia QR
+2026-03-23,D1 Moniquirá,Moniquirá,CLI0137,Huevos AA x12,Proteínas,1,12736,12736,Efectivo
+2026-03-23,D1 Acacías,Acacías,CLI0158,Café Sello Rojo 250g,Bebidas,2,11270,22540,Tarjeta débito
+2026-03-24,D1 Moniquirá,Moniquirá,CLI0144,Gaseosa Postobón 1.5L,Bebidas,2,5403,10806,Efectivo
+2026-03-24,D1 Acacías,Acacías,CLI0072,Lentejas 500g,Granos,1,6357,6357,Efectivo
+2026-03-24,D1 Moniquirá,Moniquirá,CLI0112,Frijol Rojo 500g,Granos,4,7993,31972,Nequi
+2026-03-24,Ara Tumaco,Tumaco,CLI0063,Huevos AA x12,Proteínas,4,12307,49228,Tarjeta débito
+2026-03-24,Ara San Gil,San Gil,CLI0226,Panela Cuadrada 500g,Endulzantes,1,4126,4126,Nequi
+2026-03-24,D1 Acacías,Acacías,CLI0038,Huevos AA x12,Proteínas,3,12264,36792,Efectivo
+2026-03-24,Ara Tumaco,Tumaco,CLI0294,Pasta Doria 500g,Granos,1,3981,3981,Efectivo
+2026-03-24,D1 El Bagre,El Bagre,CLI0035,Café Sello Rojo 250g,Bebidas,2,11766,23532,Efectivo
+2026-03-24,D1 El Bagre,El Bagre,CLI0148,Pasta Doria 500g,Granos,3,3868,11604,Daviplata
+2026-03-24,D1 Moniquirá,Moniquirá,CLI0231,Azúcar Manuelita 1kg,Endulzantes,2,4596,9192,Nequi
+2026-03-24,Ara Tumaco,Tumaco,CLI0135,Huevos AA x12,Proteínas,1,12415,12415,Nequi
+2026-03-25,Ara Tumaco,Tumaco,CLI0252,Jabón Rey 300g,Aseo,2,3165,6330,Nequi
+2026-03-25,Ara San Gil,San Gil,CLI0011,Harina PAN 1kg,Granos,3,5213,15639,Efectivo
+2026-03-25,D1 Acacías,Acacías,CLI0170,Papel higiénico Familia x4,Aseo,3,9778,29334,Efectivo
+2026-03-25,D1 Moniquirá,Moniquirá,CLI0288,Gaseosa Postobón 1.5L,Bebidas,4,5349,21396,Efectivo
+2026-03-25,D1 El Bagre,El Bagre,CLI0269,Arroz Diana 1kg,Granos,2,4552,9104,Efectivo
+2026-03-25,D1 El Bagre,El Bagre,CLI0297,Lentejas 500g,Granos,4,6367,25468,Nequi
+2026-03-25,Ara Tumaco,Tumaco,CLI0251,Frijol Rojo 500g,Granos,1,7911,7911,Tarjeta débito
+2026-03-25,Ara San Gil,San Gil,CLI0159,Sardinas Van Camps,Enlatados,3,5136,15408,Tarjeta débito
+2026-03-25,D1 Moniquirá,Moniquirá,CLI0185,Harina PAN 1kg,Granos,4,5323,21292,Efectivo
+2026-03-25,D1 El Bagre,El Bagre,CLI0090,Papel higiénico Familia x4,Aseo,3,9866,29598,Bancolombia QR
+2026-03-25,D1 Moniquirá,Moniquirá,CLI0207,Atún Van Camps,Enlatados,3,6714,20142,Tarjeta débito
+2026-03-26,Ara Tumaco,Tumaco,CLI0263,Gaseosa Postobón 1.5L,Bebidas,1,5455,5455,Efectivo
+2026-03-26,Ara Tumaco,Tumaco,CLI0028,Huevos AA x12,Proteínas,2,12774,25548,Bancolombia QR
+2026-03-26,Ara Tumaco,Tumaco,CLI0234,Huevos AA x12,Proteínas,2,12302,24604,Efectivo
+2026-03-26,Ara San Gil,San Gil,CLI0246,Frijol Rojo 500g,Granos,1,7951,7951,Bancolombia QR
+2026-03-26,D1 Moniquirá,Moniquirá,CLI0272,Café Sello Rojo 250g,Bebidas,1,11477,11477,Daviplata
+2026-03-26,D1 Moniquirá,Moniquirá,CLI0205,Harina PAN 1kg,Granos,1,5264,5264,Bancolombia QR
+2026-03-26,Ara Tumaco,Tumaco,CLI0059,Papel higiénico Familia x4,Aseo,1,10019,10019,Nequi
+2026-03-26,D1 Moniquirá,Moniquirá,CLI0056,Yogurt Alpina 1L,Lácteos,2,7289,14578,Efectivo
+2026-03-26,Ara Tumaco,Tumaco,CLI0114,Pan tajado Bimbo,Panadería,2,6977,13954,Efectivo
+2026-03-26,Ara Tumaco,Tumaco,CLI0051,Azúcar Manuelita 1kg,Endulzantes,2,4605,9210,Daviplata
+2026-03-26,D1 Moniquirá,Moniquirá,CLI0133,Huevos AA x12,Proteínas,2,12700,25400,Bancolombia QR
+2026-03-26,Ara San Gil,San Gil,CLI0119,Gaseosa Postobón 1.5L,Bebidas,1,5545,5545,Daviplata
+2026-03-26,D1 El Bagre,El Bagre,CLI0246,Crema dental Colgate,Aseo,6,6518,39108,Efectivo
+2026-03-27,Ara San Gil,San Gil,CLI0270,Papel higiénico Familia x4,Aseo,2,9937,19874,Daviplata
+2026-03-27,D1 El Bagre,El Bagre,CLI0214,Detergente Fab 1kg,Aseo,5,11143,55715,Efectivo
+2026-03-27,D1 Moniquirá,Moniquirá,CLI0180,Lentejas 500g,Granos,1,6079,6079,Nequi
+2026-03-27,D1 Moniquirá,Moniquirá,CLI0191,Pasta Doria 500g,Granos,4,3850,15400,Efectivo
+2026-03-27,Ara San Gil,San Gil,CLI0058,Sardinas Van Camps,Enlatados,5,5183,25915,Efectivo
+2026-03-27,Ara Tumaco,Tumaco,CLI0201,Pan tajado Bimbo,Panadería,1,7095,7095,Efectivo
+2026-03-27,Ara Tumaco,Tumaco,CLI0052,Huevos AA x12,Proteínas,3,12843,38529,Efectivo
+2026-03-27,D1 Moniquirá,Moniquirá,CLI0047,Azúcar Manuelita 1kg,Endulzantes,2,4727,9454,Nequi
+2026-03-27,D1 Moniquirá,Moniquirá,CLI0013,Harina PAN 1kg,Granos,4,5278,21112,Daviplata
+2026-03-27,D1 Moniquirá,Moniquirá,CLI0105,Aceite Girasol 1L,Aceites,6,8423,50538,Efectivo
+2026-03-27,D1 El Bagre,El Bagre,CLI0242,Papel higiénico Familia x4,Aseo,1,9916,9916,Efectivo
+2026-03-27,D1 El Bagre,El Bagre,CLI0186,Panela Cuadrada 500g,Endulzantes,1,4150,4150,Efectivo
+2026-03-28,D1 Moniquirá,Moniquirá,CLI0188,Aceite Girasol 1L,Aceites,1,8377,8377,Nequi
+2026-03-28,D1 El Bagre,El Bagre,CLI0120,Panela Cuadrada 500g,Endulzantes,1,4139,4139,Efectivo
+2026-03-28,D1 Acacías,Acacías,CLI0142,Azúcar Manuelita 1kg,Endulzantes,1,4563,4563,Efectivo
+2026-03-28,D1 El Bagre,El Bagre,CLI0250,Pasta Doria 500g,Granos,2,4008,8016,Tarjeta débito
+2026-03-28,Ara San Gil,San Gil,CLI0093,Sardinas Van Camps,Enlatados,2,5194,10388,Nequi
+2026-03-28,Ara Tumaco,Tumaco,CLI0220,Pan tajado Bimbo,Panadería,4,6907,27628,Nequi
+2026-03-28,Ara Tumaco,Tumaco,CLI0275,Yogurt Alpina 1L,Lácteos,3,7187,21561,Efectivo
+2026-03-28,D1 El Bagre,El Bagre,CLI0041,Café Sello Rojo 250g,Bebidas,3,11490,34470,Daviplata
+2026-03-29,Ara Tumaco,Tumaco,CLI0097,Papel higiénico Familia x4,Aseo,1,9875,9875,Tarjeta débito
+2026-03-29,Ara Tumaco,Tumaco,CLI0223,Leche Alquería 1L,Lácteos,4,3763,15052,Tarjeta débito
+2026-03-29,Ara Tumaco,Tumaco,CLI0235,Gaseosa Postobón 1.5L,Bebidas,3,5462,16386,Efectivo
+2026-03-29,Ara Tumaco,Tumaco,CLI0196,Sardinas Van Camps,Enlatados,2,5217,10434,Efectivo
+2026-03-29,D1 El Bagre,El Bagre,CLI0273,Leche Alquería 1L,Lácteos,2,3875,7750,Efectivo
+2026-03-29,D1 El Bagre,El Bagre,CLI0225,Arroz Diana 1kg,Granos,2,4624,9248,Daviplata
+2026-03-30,D1 El Bagre,El Bagre,CLI0187,Leche Alquería 1L,Lácteos,4,3864,15456,Efectivo
+2026-03-30,Ara San Gil,San Gil,CLI0269,Atún Van Camps,Enlatados,2,6737,13474,Daviplata
+2026-03-30,D1 Moniquirá,Moniquirá,CLI0166,Jabón Rey 300g,Aseo,1,3262,3262,Nequi
+2026-03-30,D1 Moniquirá,Moniquirá,CLI0192,Arroz Diana 1kg,Granos,3,4420,13260,Efectivo
+2026-03-30,D1 El Bagre,El Bagre,CLI0165,Harina PAN 1kg,Granos,1,5285,5285,Efectivo
+2026-03-30,D1 Acacías,Acacías,CLI0201,Crema dental Colgate,Aseo,2,6436,12872,Efectivo
+2026-03-30,Ara San Gil,San Gil,CLI0058,Crema dental Colgate,Aseo,1,6410,6410,Efectivo
+2026-03-30,Ara San Gil,San Gil,CLI0050,Aceite Girasol 1L,Aceites,1,8421,8421,Tarjeta débito
+2026-03-30,D1 Moniquirá,Moniquirá,CLI0176,Huevos AA x12,Proteínas,4,12760,51040,Nequi
+2026-03-30,Ara Tumaco,Tumaco,CLI0228,Atún Van Camps,Enlatados,4,6705,26820,Nequi
+2026-03-30,D1 Acacías,Acacías,CLI0245,Crema dental Colgate,Aseo,1,6489,6489,Bancolombia QR
+2026-03-30,Ara San Gil,San Gil,CLI0123,Atún Van Camps,Enlatados,1,6712,6712,Nequi
+2026-03-30,Ara San Gil,San Gil,CLI0294,Harina PAN 1kg,Granos,1,5268,5268,Bancolombia QR
+2026-03-30,D1 Acacías,Acacías,CLI0084,Azúcar Manuelita 1kg,Endulzantes,2,4625,9250,Tarjeta débito
+2026-03-30,D1 Acacías,Acacías,CLI0161,Pasta Doria 500g,Granos,5,3897,19485,Bancolombia QR
+2026-03-30,D1 Acacías,Acacías,CLI0088,Pasta Doria 500g,Granos,2,3935,7870,Efectivo
+2026-03-30,D1 El Bagre,El Bagre,CLI0290,Huevos AA x12,Proteínas,5,12518,62590,Daviplata
+2026-03-31,D1 Acacías,Acacías,CLI0117,Yogurt Alpina 1L,Lácteos,1,7315,7315,Nequi
+2026-03-31,D1 Moniquirá,Moniquirá,CLI0026,Huevos AA x12,Proteínas,3,12318,36954,Efectivo
+2026-03-31,D1 Moniquirá,Moniquirá,CLI0253,Sardinas Van Camps,Enlatados,2,5141,10282,Efectivo
+2026-03-31,Ara Tumaco,Tumaco,CLI0053,Café Sello Rojo 250g,Bebidas,1,11429,11429,Daviplata
+2026-03-31,D1 El Bagre,El Bagre,CLI0231,Frijol Rojo 500g,Granos,2,7887,15774,Efectivo
+2026-03-31,D1 El Bagre,El Bagre,CLI0195,Lentejas 500g,Granos,1,6173,6173,Nequi
+2026-03-31,Ara San Gil,San Gil,CLI0217,Papel higiénico Familia x4,Aseo,4,9761,39044,Nequi
+2026-03-31,Ara Tumaco,Tumaco,CLI0082,Leche Alquería 1L,Lácteos,2,3729,7458,Daviplata
+2026-03-31,Ara San Gil,San Gil,CLI0245,Frijol Rojo 500g,Granos,3,7899,23697,Efectivo
+2026-03-31,D1 Acacías,Acacías,CLI0137,Café Sello Rojo 250g,Bebidas,3,11316,33948,Efectivo
+2026-03-31,D1 Acacías,Acacías,CLI0165,Papel higiénico Familia x4,Aseo,6,9669,58014,Efectivo
+2026-03-31,D1 Acacías,Acacías,CLI0243,Atún Van Camps,Enlatados,1,6720,6720,Efectivo
